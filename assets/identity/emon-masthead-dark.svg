@@ -41,7 +41,6 @@
 <text x="932.0" y="204.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.0" fill="#3B82F6" text-anchor="start" letter-spacing="1">05</text>
 <text x="962.0" y="204.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#E6EDF6" text-anchor="start">Archive</text>
 <line x1="932" y1="218" x2="1148" y2="218" stroke="#334155" stroke-width="1"/>
-<text x="1148.0" y="246.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#94A3B8" text-anchor="end" letter-spacing="1.2">EST. 2025</text>
 <g stroke="#334155" stroke-width="2" fill="none"><path d="M 4 16 H 16 V 4"/><path d="M 1196 16 H 1184 V 4"/><path d="M 4 284 H 16 V 296"/><path d="M 1196 284 H 1184 V 296"/></g>
 <g stroke="#334155" stroke-width="1.5" opacity="0.8"><path d="M 880 150 H 892 M 886 144 V 156"/></g>
 <g stroke="#334155" stroke-width="1.2" opacity="0.6"><path d="M 295 270 H 305 M 300 265 V 275"/></g>
