@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-labelledby="t d">
+  <title id="t">AUVYQ identity plate</title>
+  <desc id="d">Abstract plate: network requests flowing through a declarative filter gate; blocked requests stop as dots, allowed ones pass.</desc>
+
+<rect width="800" height="450" fill="#101827"/>
+<rect width="800" height="450" fill="url(#pl-grid)"/>
+<pattern id="pl-grid" width="25" height="25" patternUnits="userSpaceOnUse">
+  <path d="M 25 0 L 0 0 0 25" fill="none" stroke="#334155" stroke-opacity="0.5" stroke-width="1.0"/>
+</pattern>
+<rect x="12" y="12" width="776" height="426" fill="none" stroke="#334155" stroke-width="1.5"/>
+<text x="36.0" y="54.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.0" fill="#3B82F6" text-anchor="start" letter-spacing="2">CASE 02</text>
+<text x="36.0" y="92.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="30.0" fill="#E6EDF6" text-anchor="start">AUVYQ</text>
+<text x="36.0" y="116.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.0" fill="#94A3B8" text-anchor="start">Ad blocker, tracker shield &amp; threat detector</text>
+<g stroke="#334155" stroke-width="2" fill="none"><path d="M 2 12 H 12 V 2"/><path d="M 798 12 H 788 V 2"/><path d="M 2 438 H 12 V 448"/><path d="M 798 438 H 788 V 448"/></g>
+<line x1="36" y1="410" x2="764" y2="410" stroke="#334155" stroke-width="1"/>
+<text x="36.0" y="432.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#94A3B8" text-anchor="start" letter-spacing="0.5">TYPESCRIPT · CHROME MV3 · DECLARATIVENETREQUEST · 10 RULESETS · COSMETIC FILTERS</text>
+<rect x="633" y="92" width="14" height="240" fill="#E6EDF6"/>
+<text x="640.0" y="352.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.0" fill="#E6EDF6" text-anchor="middle" letter-spacing="1.5">DNR</text>
+<text x="640.0" y="368.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.0" fill="#E6EDF6" text-anchor="middle" letter-spacing="1.5">FILTER</text>
+<line x1="470" y1="120" x2="656" y2="120" stroke="#334155" stroke-width="2.4"/>
+<line x1="656" y1="120" x2="728" y2="120" stroke="#334155" stroke-width="2.4" stroke-dasharray="2 6"/>
+<line x1="470" y1="160" x2="624" y2="160" stroke="#E6EDF6" stroke-width="2.4"/>
+<circle cx="624" cy="160" r="5" fill="#3B82F6"/>
+<line x1="470" y1="200" x2="624" y2="200" stroke="#E6EDF6" stroke-width="2.4"/>
+<circle cx="624" cy="200" r="5" fill="#3B82F6"/>
+<line x1="470" y1="240" x2="656" y2="240" stroke="#334155" stroke-width="2.4"/>
+<line x1="656" y1="240" x2="728" y2="240" stroke="#334155" stroke-width="2.4" stroke-dasharray="2 6"/>
+<line x1="470" y1="280" x2="624" y2="280" stroke="#E6EDF6" stroke-width="2.4"/>
+<circle cx="624" cy="280" r="5" fill="#3B82F6"/>
+<line x1="470" y1="320" x2="656" y2="320" stroke="#334155" stroke-width="2.4"/>
+<line x1="656" y1="320" x2="728" y2="320" stroke="#334155" stroke-width="2.4" stroke-dasharray="2 6"/>
+<text x="470.0" y="96.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.0" fill="#94A3B8" text-anchor="start" letter-spacing="1">REQUESTS</text>
+<text x="680.0" y="132.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#3B82F6" text-anchor="start" letter-spacing="1">BLOCKED</text>
+<text x="680.0" y="328.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#94A3B8" text-anchor="start" letter-spacing="1">ALLOWED</text>
+<text x="470.0" y="402.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.0" fill="#E6EDF6" text-anchor="start" letter-spacing="1">14,347 RULES</text>
+</svg>

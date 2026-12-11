@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-labelledby="t d">
+  <title id="t">The EmOn Engineering Map</title>
+  <desc id="d">Diagram linking four engineering domains — product engineering, browser systems and privacy, data engineering, computing foundations — to the repositories representing each, around shared principles at the centre.</desc>
+
+<rect width="1200" height="640" fill="#0B1220"/>
+<pattern id="em-grid" width="25" height="25" patternUnits="userSpaceOnUse">
+  <path d="M 25 0 L 0 0 0 25" fill="none" stroke="#334155" stroke-opacity="0.4" stroke-width="1.0"/>
+</pattern>
+<rect width="1200" height="640" fill="url(#em-grid)"/>
+<rect x="14" y="14" width="1172" height="612" fill="none" stroke="#334155" stroke-width="1.5"/>
+<g stroke="#334155" stroke-width="2" fill="none"><path d="M 3 14 H 14 V 3"/><path d="M 1197 14 H 1186 V 3"/><path d="M 3 626 H 14 V 637"/><path d="M 1197 626 H 1186 V 637"/></g>
+<text x="40.0" y="52.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.0" fill="#3B82F6" text-anchor="start" letter-spacing="2">FIG. 02</text>
+<text x="40.0" y="86.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="24.0" fill="#E6EDF6" text-anchor="start" letter-spacing="1.5">THE ENGINEERING MAP</text>
+<text x="40.0" y="118.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#94A3B8" text-anchor="start">How the repositories connect to engineering domains and shared principles.</text>
+<text x="1160.0" y="52.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.0" fill="#94A3B8" text-anchor="end" letter-spacing="1">— DOMAIN</text>
+<rect x="1149" y="44" width="10" height="10" fill="none" stroke="#E6EDF6" stroke-width="1.6"/>
+<text x="1030.0" y="52.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.0" fill="#94A3B8" text-anchor="end" letter-spacing="1">· PRINCIPLE</text>
+<circle cx="1035" cy="48" r="4" fill="#3B82F6"/>
+<text x="920.0" y="52.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.0" fill="#94A3B8" text-anchor="end" letter-spacing="1">— REPOSITORY</text>
+<line x1="922" y1="48" x2="934" y2="48" stroke="#3B82F6" stroke-width="2.2"/>
+<path d="M 370 245.0 Q 600.0 245.0 574.0 273 T 537 416 600.0 400" stroke="#334155" stroke-width="2" fill="none"/>
+<path d="M 370 495.0 Q 600.0 495.0 574.0 478 T 537 390 600.0 400" stroke="#334155" stroke-width="2" fill="none"/>
+<path d="M 830 245.0 Q 600.0 245.0 626.0 273 T 537 416 600.0 400" stroke="#334155" stroke-width="2" fill="none"/>
+<path d="M 830 495.0 Q 600.0 495.0 626.0 478 T 537 390 600.0 400" stroke="#334155" stroke-width="2" fill="none"/>
+<circle cx="600.0" cy="400" r="88" fill="#1E3A8A" fill-opacity="0.55" stroke="#E6EDF6" stroke-width="1.8"/>
+<circle cx="600.0" cy="400" r="74" fill="none" stroke="#334155" stroke-width="1"/>
+<text x="600.0" y="356.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#E6EDF6" text-anchor="middle" letter-spacing="1.8">SHARED PRINCIPLES</text>
+<circle cx="548.0" cy="367" r="3.2" fill="#3B82F6"/>
+<text x="560.0" y="378.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#E6EDF6" text-anchor="start">Reliability</text>
+<circle cx="548.0" cy="388" r="3.2" fill="#3B82F6"/>
+<text x="560.0" y="399.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#E6EDF6" text-anchor="start">Maintainability</text>
+<circle cx="548.0" cy="409" r="3.2" fill="#3B82F6"/>
+<text x="560.0" y="420.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#E6EDF6" text-anchor="start">Privacy</text>
+<circle cx="548.0" cy="430" r="3.2" fill="#3B82F6"/>
+<text x="560.0" y="441.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#E6EDF6" text-anchor="start">Data Integrity</text>
+<circle cx="548.0" cy="451" r="3.2" fill="#3B82F6"/>
+<text x="560.0" y="462.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#E6EDF6" text-anchor="start">Usability</text>
+<text x="600.0" y="462.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#94A3B8" text-anchor="middle" letter-spacing="0.4">applied across every project</text>
+<rect x="40" y="170" width="330" height="150" fill="#0B1220" stroke="#E6EDF6" stroke-width="1.8"/>
+<rect x="40" y="170" width="330" height="150" fill="url(#em-grid)"/>
+<rect x="40" y="170" width="330" height="34" fill="#1E3A8A" fill-opacity="0.5"/>
+<text x="54.0" y="193.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14.0" fill="#3B82F6" text-anchor="start" letter-spacing="1">P1</text>
+<text x="88.0" y="193.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14.0" fill="#E6EDF6" text-anchor="start">Product Engineering</text>
+<text x="54.0" y="230.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#94A3B8" text-anchor="start">mobile app + web platform</text>
+<line x1="54" y1="254" x2="80" y2="254" stroke="#3B82F6" stroke-width="2.2"/>
+<text x="88.0" y="258.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#E6EDF6" text-anchor="start">Scaneliq</text>
+<line x1="54" y1="280" x2="80" y2="280" stroke="#3B82F6" stroke-width="2.2"/>
+<text x="88.0" y="284.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#E6EDF6" text-anchor="start">Food-Flow</text>
+<g stroke="#334155" stroke-width="1.2" opacity="0.8"><path d="M 343 298 H 353 M 348 293 V 303"/></g>
+<rect x="40" y="420" width="330" height="150" fill="#0B1220" stroke="#E6EDF6" stroke-width="1.8"/>
+<rect x="40" y="420" width="330" height="150" fill="url(#em-grid)"/>
+<rect x="40" y="420" width="330" height="34" fill="#1E3A8A" fill-opacity="0.5"/>
+<text x="54.0" y="443.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14.0" fill="#3B82F6" text-anchor="start" letter-spacing="1">P2</text>
+<text x="88.0" y="443.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14.0" fill="#E6EDF6" text-anchor="start">Browser Systems &amp; Privacy</text>
+<text x="54.0" y="480.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#94A3B8" text-anchor="start">chrome extensions · MV3</text>
+<line x1="54" y1="504" x2="80" y2="504" stroke="#3B82F6" stroke-width="2.2"/>
+<text x="88.0" y="508.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#E6EDF6" text-anchor="start">AUVYQ</text>
+<line x1="54" y1="530" x2="80" y2="530" stroke="#3B82F6" stroke-width="2.2"/>
+<text x="88.0" y="534.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#E6EDF6" text-anchor="start">Z.ai Chat Exporter</text>
+<g stroke="#334155" stroke-width="1.2" opacity="0.8"><path d="M 343 548 H 353 M 348 543 V 553"/></g>
+<rect x="830" y="170" width="330" height="150" fill="#0B1220" stroke="#E6EDF6" stroke-width="1.8"/>
+<rect x="830" y="170" width="330" height="150" fill="url(#em-grid)"/>
+<rect x="830" y="170" width="330" height="34" fill="#1E3A8A" fill-opacity="0.5"/>
+<text x="844.0" y="193.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14.0" fill="#3B82F6" text-anchor="start" letter-spacing="1">P3</text>
+<text x="878.0" y="193.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14.0" fill="#E6EDF6" text-anchor="start">Data Engineering</text>
+<text x="844.0" y="230.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#94A3B8" text-anchor="start">relational schema design</text>
+<line x1="844" y1="254" x2="870" y2="254" stroke="#3B82F6" stroke-width="2.2"/>
+<text x="878.0" y="258.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#E6EDF6" text-anchor="start">Disaster Relief RMS</text>
+<g stroke="#334155" stroke-width="1.2" opacity="0.8"><path d="M 1133 298 H 1143 M 1138 293 V 303"/></g>
+<rect x="830" y="420" width="330" height="150" fill="#0B1220" stroke="#E6EDF6" stroke-width="1.8"/>
+<rect x="830" y="420" width="330" height="150" fill="url(#em-grid)"/>
+<rect x="830" y="420" width="330" height="34" fill="#1E3A8A" fill-opacity="0.5"/>
+<text x="844.0" y="443.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14.0" fill="#3B82F6" text-anchor="start" letter-spacing="1">P4</text>
+<text x="878.0" y="443.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14.0" fill="#E6EDF6" text-anchor="start">Computing Foundations</text>
+<text x="844.0" y="480.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#94A3B8" text-anchor="start">data structures &amp; algorithms</text>
+<line x1="844" y1="504" x2="870" y2="504" stroke="#3B82F6" stroke-width="2.2"/>
+<text x="878.0" y="508.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#E6EDF6" text-anchor="start">DSA Learning Journey</text>
+<g stroke="#334155" stroke-width="1.2" opacity="0.8"><path d="M 1133 548 H 1143 M 1138 543 V 553"/></g>
+<line x1="40" y1="594" x2="1160" y2="594" stroke="#334155" stroke-width="1"/>
+<text x="40.0" y="616.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.0" fill="#94A3B8" text-anchor="start" letter-spacing="1.5">EMON — ENGINEERING FIELDBOOK</text>
+<text x="1160.0" y="616.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.0" fill="#94A3B8" text-anchor="end" letter-spacing="1">ALL PROJECTS PUBLIC ON GITHUB — VERIFIED LINKS IN CASE FILES BELOW</text>
+</svg>
