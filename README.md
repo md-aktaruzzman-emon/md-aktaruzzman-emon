@@ -1,161 +1,130 @@
-# Md. Aktaruzzman Emon
-
 <p align="center">
-  <img src="banner.svg" alt="Md. Aktaruzzman Emon - Banner" width="100%">
+  <img src="assets/identity/emon-masthead.svg#gh-light-mode-only" alt="EmOn Engineering Fieldbook masthead: monogram, name Md. Aktaruzzman Emon, tagline Engineering ideas into working systems, with links and publication index" width="840">
+  <img src="assets/identity/emon-masthead-dark.svg#gh-dark-mode-only" alt="" width="840">
 </p>
 
+<h3 align="center">Md. Aktaruzzman Emon</h3>
+<p align="center"><em>Engineering ideas into working systems.</em></p>
+<p align="center"><sub>Computer Science Undergraduate · Software Engineering · Systems · Privacy & Security</sub></p>
 <p align="center">
-  <strong>Computer Science Undergraduate • Systems Programming • Defensive Cybersecurity • Software Engineering</strong>
+  <a href="https://my-portfolio0-1.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://github.com/md-aktaruzzman-emon">GitHub</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/mdaktaruzzmanemon/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:mdaktaruzzman1156@gmail.com">Email</a>
 </p>
 
-<p align="center">
-  <em>Building practical software tools in C, C++, Java, and Python — with a focus on ethical, defensive cybersecurity.</em>
-</p>
+### Selected Work
 
-<p align="center">
-  <a href="mailto:mdaktaruzzman1156@gmail.com">
-    <img src="https://img.shields.io/badge/Email-mdaktaruzzman1156%40gmail.com-A0D2EB?style=flat-square&logo=gmail&logoColor=09050d" alt="Email">
-  </a>&nbsp;
-  <a href="https://github.com/md-aktaruzzman-emon">
-    <img src="https://img.shields.io/badge/GitHub-md--aktaruzzman--emon-A0D2EB?style=flat-square&logo=github&logoColor=09050d" alt="GitHub">
-  </a>&nbsp;
-  <a href="https://www.linkedin.com/in/mdaktaruzzmanemon/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-8458B3?style=flat-square&logo=linkedin&logoColor=E5EAF5" alt="LinkedIn">
-  </a>
-</p>
+| # | Project | One line | Source |
+| :--: | :-- | :-- | :-- |
+| **01** | **Scaneliq** — local-first document scanner & searchable-PDF studio | Bengali + Latin OCR, on-device vault, Flutter/Android | [repo](https://github.com/md-aktaruzzman-emon/Scaneliq-Doc-Scanner) |
+| **02** | **AUVYQ** — privacy-first ad blocker & threat detector | MV3 network + cosmetic filtering, on-device scoring, TypeScript | [repo](https://github.com/md-aktaruzzman-emon/AUVYQ-ad-blocker-Extension) |
+| 03 | Z.ai Chat Exporter — AI chat → PDF / DOCX / Markdown, in-browser | 9 formats, zero data leaves the browser | [repo](https://github.com/md-aktaruzzman-emon/Z.ai-Chat-Exporter) |
+| 04 | Food-Flow — expiry-aware food rescue platform (team project) | Django 5, concurrency-safe claims, real screenshots below | [repo](https://github.com/md-aktaruzzman-emon/Food-Flow-Wabside-) |
 
 ---
 
-### 👤 About Me
+## `00` — Philosophy
 
-I am a Computer Science undergraduate with a strong academic and practical interest in **systems programming**, **cybersecurity**, **software engineering**, and **database systems**. I enjoy working close to the metal in C and C++, while also building automation scripts and object-oriented utilities in Python and Java.
-
-*   **Code Quality:** I prioritize readable, modular, and well-commented code.
-*   **Engineering Habit:** I integrate unit tests and systematic debugging practices early in my projects.
-*   **Security First:** I approach software development with secure coding principles in mind.
-*   **Honest Learning:** I focus on building complete, small-scale utility tools rather than copying tutorials.
-
-I am actively developing my technical skills, preparing for internships, and looking to collaborate on open-source projects.
+I build small, complete tools instead of collecting technologies — most starting from a one-sentence need: *scan a Bengali document and search it later*, *export this chat as a real PDF*, *block ads without handing my traffic to anyone*. The common pattern is deliberate: local-first storage, offline-capable logic, data that stays on the user's device. And because one of my projects once shipped documented features that didn't actually work, I verify claims against source before I make them — a feature exists when the code runs it, not when a document mentions it.
 
 ---
 
-### 🚀 Currently Learning & Building
-
-*   💻 **Systems Programming:** Deeper study of memory models, file-handling API concepts, and C/C++ build pipelines.
-*   🧠 **Algorithms & Data Structures:** Writing clean implementations of standard structures and testing edge cases.
-*   ☕ **Java OOP:** Creating structured applications with clean class design, exceptions, and unit testing.
-*   🛡️ **Cybersecurity Automation:** Developing Python scripts to parse reports and analyze logs.
-*   🗄️ **Databases:** Normalizing schemas, designing entity-relationship models, and writing clean SQL queries.
-*   🛠️ **Modern Tooling:** Working with Linux shell commands, Git workflow patterns, and basic GitHub Actions pipelines.
-
----
-
-### 📂 Featured Projects
-
-| Project | Description | Tech Stack | Status |
-| :--- | :--- | :--- | :---: |
-| [`cpp-dsa-lab`](https://github.com/md-aktaruzzman-emon/cpp-dsa-lab) | C++ data structures and algorithms practice, complete with explanations and tests. | C++ | 🔨 In Progress |
-| [`c-systems-toolkit`](https://github.com/md-aktaruzzman-emon/c-systems-toolkit) | Small C systems tools covering file handling, memory concepts, and custom debugging wrappers. | C | 🔨 In Progress |
-| [`java-oop-library-system`](https://github.com/md-aktaruzzman-emon/java-oop-library-system) | Java OOP project showing class hierarchy design, interfaces, custom exceptions, and unit tests. | Java | 📋 Planned |
-| [`securiscan`](https://github.com/md-aktaruzzman-emon/securiscan) | Python defensive security tool for parsing raw scanner output and generating structured reports. | Python | 📋 Planned |
-| [`database-schema-lab`](https://github.com/md-aktaruzzman-emon/database-schema-lab) | SQL schema design repository focusing on normalization, ER diagrams, and query optimization. | SQL | 📋 Planned |
-| [`cybersecurity-labs`](https://github.com/md-aktaruzzman-emon/cybersecurity-labs) | Collection of ethical lab notes, vulnerability analysis reports, and network packet capture logs. | Markdown | 🔨 In Progress |
-
-> **Note on Project Status:** Repositories marked **Planned** are designed and structured but not yet initialized; **In Progress** repositories are actively developed.
-
----
-
-### ⚙️ Technical Skills
-
-<table>
-  <tr>
-    <td valign="top" width="33%">
-      <h4>Strong</h4>
-      <img src="https://img.shields.io/badge/C-8458B3?style=flat-square&logo=c&logoColor=E5EAF5" alt="C"><br>
-      <img src="https://img.shields.io/badge/C++-8458B3?style=flat-square&logo=c%2B%2B&logoColor=E5EAF5" alt="C++"><br>
-      <img src="https://img.shields.io/badge/Git-8458B3?style=flat-square&logo=git&logoColor=E5EAF5" alt="Git"><br>
-      <img src="https://img.shields.io/badge/GitHub-8458B3?style=flat-square&logo=github&logoColor=E5EAF5" alt="GitHub">
-    </td>
-    <td valign="top" width="33%">
-      <h4>Comfortable</h4>
-      <img src="https://img.shields.io/badge/Java-A0D2EB?style=flat-square&logo=openjdk&logoColor=09050d" alt="Java"><br>
-      <img src="https://img.shields.io/badge/Python-A0D2EB?style=flat-square&logo=python&logoColor=09050d" alt="Python"><br>
-      <img src="https://img.shields.io/badge/SQL-A0D2EB?style=flat-square&logo=postgresql&logoColor=09050d" alt="SQL"><br>
-      <img src="https://img.shields.io/badge/Linux-A0D2EB?style=flat-square&logo=linux&logoColor=09050d" alt="Linux">
-    </td>
-    <td valign="top" width="33%">
-      <h4>Learning</h4>
-      <img src="https://img.shields.io/badge/Nmap-A28089?style=flat-square" alt="Nmap"><br>
-      <img src="https://img.shields.io/badge/Wireshark-A28089?style=flat-square&logo=wireshark&logoColor=E5EAF5" alt="Wireshark"><br>
-      <img src="https://img.shields.io/badge/CMake-A28089?style=flat-square&logo=cmake&logoColor=E5EAF5" alt="CMake"><br>
-      <img src="https://img.shields.io/badge/Actions-A28089?style=flat-square&logo=githubactions&logoColor=E5EAF5" alt="GitHub Actions">
-    </td>
-  </tr>
-</table>
-
-<details>
-  <summary><strong>Detailed Skills Index</strong></summary>
-  <br>
-
-| Category | Competencies |
-| :--- | :--- |
-| **Programming Languages** | C, C++, Java, Python, SQL |
-| **Software Engineering** | Data structures & algorithms, OOP, clean code, debugging, unit testing, documentation, Git/GitHub |
-| **Systems Programming** | C/C++ development, file handling, memory management concepts, Linux command line, Make/CMake basics |
-| **Cybersecurity** | Defensive practices, secure coding fundamentals, vulnerability scanning, Nmap, Wireshark packet analysis |
-| **Databases** | Relational schemas, entity-relationship design, normalization, SQL querying |
-
-</details>
-
----
-
-### 🛡️ Cybersecurity Approach
-
-My practice of security concepts is strictly **defensive, legal, and educational**. I complete all exercises, scans, and packet analyses inside isolated, authorized virtual sandboxes (private target networks, local VM labs, and sanctioned training environments) to study vulnerability behavior safely.
-
-Current areas of study and practice:
-*   **Vulnerability Scanning:** Configuring scan scopes and parsing structured output (XML/JSON logs) for automated assessment.
-*   **Network Diagnostics:** Capturing, filtering, and analyzing network handshakes and protocols inside Wireshark.
-*   **Secure Code Auditing:** Learning to detect and fix structural flaws (like buffer overflows, resource leaks, or missing input validation).
-
----
-
-### 🛠️ Engineering Workflows
-
-I focus on building sustainable software habits that match modern open-source and team environments:
-*   **Structured Commits:** Following Conventional Commits (`feat:`, `fix:`, `docs:`) to maintain clean git histories.
-*   **Clean Repository Layout:** Separating code, assets, builds, and notes systematically.
-*   **Automation:** Writing basic GitHub Actions configurations to build and run test suites automatically.
-*   **Task Management:** Tracking tasks using issues, milestones, and markdown roadmaps rather than developing ad-hoc.
-
----
-
-### 📈 GitHub Activity & Stats
+## `01` — The Engineering Map
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=md-aktaruzzman-emon&show_icons=true&bg_color=09050d&title_color=A0D2EB&icon_color=8458B3&text_color=E5EAF5&border_color=A28089" alt="GitHub Stats">
+  <img src="assets/diagrams/engineering-map.svg#gh-light-mode-only" alt="Engineering map: four domain boxes — product engineering, browser systems and privacy, data engineering, computing foundations — each listing its repositories, connected to a central circle of shared principles: reliability, maintainability, privacy, data integrity, usability" width="780">
+  <img src="assets/diagrams/engineering-map-dark.svg#gh-dark-mode-only" alt="" width="780">
 </p>
 
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=md-aktaruzzman-emon&layout=compact&bg_color=09050d&title_color=A0D2EB&text_color=E5EAF5&border_color=A28089" alt="Top Languages">
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=md-aktaruzzman-emon&theme=dark&background=09050d&stroke=A28089&ring=A0D2EB&fire=8458B3&currStreakLabel=E5EAF5&sideLabels=E5EAF5" alt="GitHub Streak">
-</p>
+Four working areas, the repositories representing each, and the five principles every project orbits: **Reliability · Maintainability · Privacy · Data Integrity · Usability**.
 
 ---
 
-### 📬 Contact & Links
+## `02` — Case Files
 
-| Service | Link / Reference |
-| :--- | :--- |
-| **GitHub** | [@md-aktaruzzman-emon](https://github.com/md-aktaruzzman-emon) |
-| **Email** | [mdaktaruzzman1156@gmail.com](mailto:mdaktaruzzman1156@gmail.com) |
-| **LinkedIn** | [Connect on LinkedIn](https://www.linkedin.com/in/mdaktaruzzmanemon/) |
-| **Resume** | [Download Resume PDF](#) |
-| **Portfolio** | [My Portfolio](https://my-portfolio0-1.vercel.app/) |
+### Case 01 · Scaneliq
 
-<p align="center">
-  <em>Thanks for visiting my profile — feel free to explore my repositories or get in touch.</em>
+<p>
+  <img src="assets/projects/scaneliq-plate.svg#gh-light-mode-only" alt="Scaneliq identity plate: a scanned document page with text lines being recognised, one line highlighted as OCR output, labelled extracted text, searchable in PDF, BN + EN" width="740">
+  <img src="assets/projects/scaneliq-plate-dark.svg#gh-dark-mode-only" alt="" width="740">
 </p>
+
+**Local-first document scanner & PDF studio** — Flutter · Dart · Kotlin · Tesseract OCR + ML Kit · SQLite FTS5
+
+Mainstream scanner apps handle Latin well, Bengali poorly, and default to someone else's cloud. Scaneliq scans on-device with dual OCR (Bengali via a native Kotlin Tesseract bridge, Latin via ML Kit) and stores pages in a searchable SQLite vault. Solo project; actively developed. → [source](https://github.com/md-aktaruzzman-emon/Scaneliq-Doc-Scanner)
+
+### Case 02 · AUVYQ
+
+<p>
+  <img src="assets/projects/auvyq-plate.svg#gh-light-mode-only" alt="AUVYQ identity plate: network requests flowing toward a DNR filter bar; blocked requests stop as blue dots, allowed requests pass through as dashed lines" width="740">
+  <img src="assets/projects/auvyq-plate-dark.svg#gh-dark-mode-only" alt="" width="740">
+</p>
+
+**Ad blocker, tracker shield & URL threat detector** — TypeScript · Chrome Manifest V3 · declarativeNetRequest · client-side ML
+
+An ad blocker that makes every filtering decision on the user's device. Upstream filter lists are compiled offline into 10 DNR rulesets (14,347 rules, counted from source) plus per-site cosmetic filters; a two-tier URL detector — deterministic heuristics plus a hash-verified, advisory-only ML classifier — warns about suspicious links. Solo project; zero runtime dependencies; actively developed. → [source](https://github.com/md-aktaruzzman-emon/AUVYQ-ad-blocker-Extension)
+
+### Case 03 · Z.ai Chat Exporter
+
+<p>
+  <img src="assets/projects/zai-exporter-plate.svg#gh-light-mode-only" alt="Z.ai Chat Exporter identity plate: a conversation thread flowing through a client-side pipeline node into format blocks for PDF, DOCX, Markdown, HTML and JSON" width="740">
+  <img src="assets/projects/zai-exporter-plate-dark.svg#gh-dark-mode-only" alt="" width="740">
+</p>
+
+**AI conversation export tool — nine formats, generated in-browser** — JavaScript · Chrome MV3 · pdf-lib · docx · KaTeX
+
+Chat archives live in a browser tab and vanish with it. This extension captures a conversation — surviving virtualized scrolling and site redesigns — and renders it entirely client-side into PDF, DOCX, Markdown, HTML, JSON and more, with math preserved as real math. No third-party service sees a byte. Solo project; paused at v2.1.0. → [source](https://github.com/md-aktaruzzman-emon/Z.ai-Chat-Exporter)
+
+### Case 04 · Food-Flow
+
+<p>
+  <img src="assets/projects/foodflow-home.png" alt="Food-Flow homepage screenshot: live rescue metrics and food-sharing intro section" width="740">
+</p>
+<p>
+  <img src="assets/projects/foodflow-donor.png" alt="Food-Flow donor dashboard screenshot: listings table with expiry countdowns and claims management" width="740">
+</p>
+
+**Community food rescue platform — a collaborative academic project** — Python · Django 5 · SQLite · vanilla JS
+
+Connects donors with surplus food to NGOs and individuals before it expires: listings carry pickup windows, recipients make concurrency-safe partial claims, and an 8-character pickup code verifies each rescue. A university team project — I maintain the repository and authored the modernized codebase, its test suite and documentation. Completed Nov 2026. → [source](https://github.com/md-aktaruzzman-emon/Food-Flow-Wabside-)
+
+---
+
+## `03` — Technical Index
+
+| Group | In my projects | Learning |
+| :-- | :-- | :-- |
+| **Programming languages** | Dart, TypeScript, JavaScript, Python, Kotlin, SQL | C, C++, Java |
+| **Application & web** | Flutter, Django 5, Android, HTML/CSS, Chrome extension APIs | responsive web patterns |
+| **Database & systems** | SQLite (FTS5), relational schema design, Linux, Git, GitHub Actions | systems programming in C/C++ |
+| **Security & privacy** | Manifest V3 network filtering, client-side crypto (PBKDF2, AES-GCM), local-first design, defensive security | secure development fundamentals |
+
+---
+
+## `04` — Workbench
+
+*As of Dec 2026.*
+
+- **Scaneliq** — reliability pass: turning the repair-report findings into regression tests
+- **AUVYQ** — filter-pipeline refinement and signed-update infrastructure
+- **Foundations** — data structures & algorithms in C/C++ ([DSA journey](https://github.com/md-aktaruzzman-emon/My-journey-of-learning-DSA-))
+- **Coursework** — B.Sc. CSE, University of Asia Pacific, Dhaka
+
+---
+
+## `05` — Archive
+
+- [Database-Project](https://github.com/md-aktaruzzman-emon/Database-Project) — **DRMS**: a 14-table relational schema (DDL, seed data, integrity constraints) for disaster-relief coordination, with a static schema browser
+- [My-journey-of-learning-DSA-](https://github.com/md-aktaruzzman-emon/My-journey-of-learning-DSA-) — C/C++ implementations of core structures: arrays, linked lists, stacks, queues, heaps, binary trees
+
+---
+
+## `06` — Contact
+
+- **Portfolio** — [my-portfolio0-1.vercel.app](https://my-portfolio0-1.vercel.app/)
+- **GitHub** — [md-aktaruzzman-emon](https://github.com/md-aktaruzzman-emon)
+- **LinkedIn** — [Md. Aktaruzzman Emon](https://www.linkedin.com/in/mdaktaruzzmanemon/)
+- **Email** — [mdaktaruzzman1156@gmail.com](mailto:mdaktaruzzman1156@gmail.com)
+
+<sub>EmOn — Engineering Fieldbook. Claims on this page were checked against source; detailed documentation lives in each repository.</sub>
