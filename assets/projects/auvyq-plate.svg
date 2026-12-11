@@ -30,7 +30,7 @@
 <line x1="470" y1="320" x2="656" y2="320" stroke="#CBD5E1" stroke-width="2.4"/>
 <line x1="656" y1="320" x2="728" y2="320" stroke="#CBD5E1" stroke-width="2.4" stroke-dasharray="2 6"/>
 <text x="470.0" y="96.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.0" fill="#64748B" text-anchor="start" letter-spacing="1">REQUESTS</text>
-<text x="680.0" y="132.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#2563EB" text-anchor="start" letter-spacing="1">BLOCKED</text>
+<text x="614.0" y="152.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#2563EB" text-anchor="end" letter-spacing="1">BLOCKED</text>
 <text x="680.0" y="328.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#64748B" text-anchor="start" letter-spacing="1">ALLOWED</text>
 <text x="470.0" y="402.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.0" fill="#0B1220" text-anchor="start" letter-spacing="1">14,347 RULES</text>
 </svg>

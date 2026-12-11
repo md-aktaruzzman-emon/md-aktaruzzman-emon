@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="t d">
+  <title id="t">EmOn — Engineering Fieldbook</title>
+  <desc id="d">Editorial masthead for the EmOn Engineering Fieldbook GitHub profile of Md. Aktaruzzman Emon.</desc>
+
+<rect width="1200" height="300" fill="#F8FAFC"/>
+<pattern id="mh-grid" width="25" height="25" patternUnits="userSpaceOnUse">
+  <path d="M 25 0 L 0 0 0 25" fill="none" stroke="#CBD5E1" stroke-opacity="0.55" stroke-width="1.0"/>
+</pattern>
+<rect width="1200" height="300" fill="url(#mh-grid)"/>
+<rect x="16" y="16" width="1168" height="268" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
+<rect x="48" y="60" width="180" height="180" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
+<rect x="48" y="60" width="180" height="180" fill="url(#mh-grid)"/>
+<g stroke="#0B1220" stroke-width="21" fill="none" stroke-linecap="round" stroke-linejoin="round" transform="translate(-35,-10) scale(0.8)"><path d="M 130 108 V 292"/><path d="M 130 108 H 232"/><path d="M 130 200 H 205"/><path d="M 130 292 H 232"/></g>
+<path d="M 232 108 C 318 108 318 200 232 200 C 318 200 318 292 232 292" stroke="#2563EB" stroke-width="10" fill="none" stroke-linecap="round" transform="translate(-35,-10) scale(0.8)"/>
+<circle cx="232" cy="108" r="5.5" fill="#2563EB" transform="translate(-35,-10) scale(0.8)"/>
+<circle cx="232" cy="200" r="5.5" fill="#2563EB" transform="translate(-35,-10) scale(0.8)"/>
+<circle cx="232" cy="292" r="5.5" fill="#2563EB" transform="translate(-35,-10) scale(0.8)"/>
+<text x="278.0" y="106.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="56.0" fill="#0B1220" text-anchor="start" letter-spacing="1">EmOn</text>
+<text x="278.0" y="140.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15.0" fill="#2563EB" text-anchor="start" letter-spacing="5.5">ENGINEERING FIELDBOOK</text>
+<text x="278.0" y="182.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="19.5" fill="#0B1220" text-anchor="start">Engineering ideas into working systems.</text>
+<text x="278.0" y="208.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#64748B" text-anchor="start">Software Engineering / Systems / Privacy &amp; Security / Product Development</text>
+<text x="278.0" y="246.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.0" fill="#2563EB" text-anchor="start">Portfolio</text>
+<text x="351.0" y="246.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.0" fill="#CBD5E1" text-anchor="start">·</text>
+<text x="366.0" y="246.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.0" fill="#2563EB" text-anchor="start">LinkedIn</text>
+<text x="432.0" y="246.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.0" fill="#CBD5E1" text-anchor="start">·</text>
+<text x="447.0" y="246.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.0" fill="#2563EB" text-anchor="start">Email</text>
+<text x="892.0" y="78.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#64748B" text-anchor="end" letter-spacing="1.2">VOL. 01 — CS UNDERGRADUATE</text>
+<text x="892.0" y="96.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#64748B" text-anchor="end" letter-spacing="1.2">UNIVERSITY OF ASIA PACIFIC (UAP)</text>
+<text x="892.0" y="114.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#64748B" text-anchor="end" letter-spacing="1.2">DHAKA, BANGLADESH</text>
+<line x1="912" y1="66" x2="912" y2="234" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="932.0" y="84.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.0" fill="#2563EB" text-anchor="start" letter-spacing="1">00</text>
+<text x="962.0" y="84.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0B1220" text-anchor="start">Philosophy</text>
+<text x="932.0" y="108.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.0" fill="#2563EB" text-anchor="start" letter-spacing="1">01</text>
+<text x="962.0" y="108.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0B1220" text-anchor="start">The Engineering Map</text>
+<text x="932.0" y="132.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.0" fill="#2563EB" text-anchor="start" letter-spacing="1">02</text>
+<text x="962.0" y="132.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0B1220" text-anchor="start">Case Files</text>
+<text x="932.0" y="156.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.0" fill="#2563EB" text-anchor="start" letter-spacing="1">03</text>
+<text x="962.0" y="156.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0B1220" text-anchor="start">Technical Index</text>
+<text x="932.0" y="180.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.0" fill="#2563EB" text-anchor="start" letter-spacing="1">04</text>
+<text x="962.0" y="180.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0B1220" text-anchor="start">Workbench</text>
+<text x="932.0" y="204.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.0" fill="#2563EB" text-anchor="start" letter-spacing="1">05</text>
+<text x="962.0" y="204.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#0B1220" text-anchor="start">Archive</text>
+<line x1="932" y1="218" x2="1148" y2="218" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1148.0" y="246.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#64748B" text-anchor="end" letter-spacing="1.2">EST. 2025</text>
+<g stroke="#CBD5E1" stroke-width="2" fill="none"><path d="M 4 16 H 16 V 4"/><path d="M 1196 16 H 1184 V 4"/><path d="M 4 284 H 16 V 296"/><path d="M 1196 284 H 1184 V 296"/></g>
+<g stroke="#CBD5E1" stroke-width="1.5" opacity="0.8"><path d="M 880 150 H 892 M 886 144 V 156"/></g>
+<g stroke="#CBD5E1" stroke-width="1.2" opacity="0.6"><path d="M 295 270 H 305 M 300 265 V 275"/></g>
+</svg>

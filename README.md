@@ -1,6 +1,6 @@
 <p align="center">
   <img src="assets/identity/emon-masthead.svg#gh-light-mode-only" alt="EmOn Engineering Fieldbook masthead: monogram, name Md. Aktaruzzman Emon, tagline Engineering ideas into working systems, with links and publication index" width="840">
-  <img src="assets/identity/emon-masthead-dark.svg#gh-dark-mode-only" alt="" width="840">
+  <img src="assets/identity/emon-masthead-dark.svg#gh-dark-mode-only" alt="EmOn Engineering Fieldbook dark-mode masthead: monogram, name EmOn, tagline Engineering ideas into working systems, and section index" width="840">
 </p>
 
 <h3 align="center">Md. Aktaruzzman Emon</h3>
@@ -34,7 +34,7 @@ I build small, complete tools instead of collecting technologies — most starti
 
 <p align="center">
   <img src="assets/diagrams/engineering-map.svg#gh-light-mode-only" alt="Engineering map: four domain boxes — product engineering, browser systems and privacy, data engineering, computing foundations — each listing its repositories, connected to a central circle of shared principles: reliability, maintainability, privacy, data integrity, usability" width="780">
-  <img src="assets/diagrams/engineering-map-dark.svg#gh-dark-mode-only" alt="" width="780">
+  <img src="assets/diagrams/engineering-map-dark.svg#gh-dark-mode-only" alt="Engineering map (dark mode): four domain boxes — product engineering, browser systems and privacy, data engineering, computing foundations — connected to a central circle of shared principles" width="780">
 </p>
 
 Four working areas, the repositories representing each, and the five principles every project orbits: **Reliability · Maintainability · Privacy · Data Integrity · Usability**.
@@ -47,7 +47,7 @@ Four working areas, the repositories representing each, and the five principles 
 
 <p>
   <img src="assets/projects/scaneliq-plate.svg#gh-light-mode-only" alt="Scaneliq identity plate: a scanned document page with text lines being recognised, one line highlighted as OCR output, labelled extracted text, searchable in PDF, BN + EN" width="740">
-  <img src="assets/projects/scaneliq-plate-dark.svg#gh-dark-mode-only" alt="" width="740">
+  <img src="assets/projects/scaneliq-plate-dark.svg#gh-dark-mode-only" alt="Scaneliq identity plate (dark mode): scanned document page with OCR text extraction lines labelled searchable in PDF, BN + EN" width="740">
 </p>
 
 **Local-first document scanner & PDF studio** — Flutter · Dart · Kotlin · Tesseract OCR + ML Kit · SQLite FTS5
@@ -58,7 +58,7 @@ Mainstream scanner apps handle Latin well, Bengali poorly, and default to someon
 
 <p>
   <img src="assets/projects/auvyq-plate.svg#gh-light-mode-only" alt="AUVYQ identity plate: network requests flowing toward a DNR filter bar; blocked requests stop as blue dots, allowed requests pass through as dashed lines" width="740">
-  <img src="assets/projects/auvyq-plate-dark.svg#gh-dark-mode-only" alt="" width="740">
+  <img src="assets/projects/auvyq-plate-dark.svg#gh-dark-mode-only" alt="AUVYQ identity plate (dark mode): network requests flowing toward a DNR filter bar with blocked and allowed request paths" width="740">
 </p>
 
 **Ad blocker, tracker shield & URL threat detector** — TypeScript · Chrome Manifest V3 · declarativeNetRequest · client-side ML
@@ -69,7 +69,7 @@ An ad blocker that makes every filtering decision on the user's device. Upstream
 
 <p>
   <img src="assets/projects/zai-exporter-plate.svg#gh-light-mode-only" alt="Z.ai Chat Exporter identity plate: a conversation thread flowing through a client-side pipeline node into format blocks for PDF, DOCX, Markdown, HTML and JSON" width="740">
-  <img src="assets/projects/zai-exporter-plate-dark.svg#gh-dark-mode-only" alt="" width="740">
+  <img src="assets/projects/zai-exporter-plate-dark.svg#gh-dark-mode-only" alt="Z.ai Chat Exporter identity plate (dark mode): conversation thread flowing through an offscreen pipeline into PDF, DOCX, Markdown, HTML and JSON blocks" width="740">
 </p>
 
 **AI conversation export tool — nine formats, generated in-browser** — JavaScript · Chrome MV3 · pdf-lib · docx · KaTeX

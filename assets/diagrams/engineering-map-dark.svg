@@ -12,30 +12,30 @@
 <text x="40.0" y="52.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.0" fill="#3B82F6" text-anchor="start" letter-spacing="2">FIG. 02</text>
 <text x="40.0" y="86.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="24.0" fill="#E6EDF6" text-anchor="start" letter-spacing="1.5">THE ENGINEERING MAP</text>
 <text x="40.0" y="118.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#94A3B8" text-anchor="start">How the repositories connect to engineering domains and shared principles.</text>
-<text x="1160.0" y="52.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.0" fill="#94A3B8" text-anchor="end" letter-spacing="1">— DOMAIN</text>
-<rect x="1149" y="44" width="10" height="10" fill="none" stroke="#E6EDF6" stroke-width="1.6"/>
-<text x="1030.0" y="52.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.0" fill="#94A3B8" text-anchor="end" letter-spacing="1">· PRINCIPLE</text>
-<circle cx="1035" cy="48" r="4" fill="#3B82F6"/>
-<text x="920.0" y="52.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.0" fill="#94A3B8" text-anchor="end" letter-spacing="1">— REPOSITORY</text>
-<line x1="922" y1="48" x2="934" y2="48" stroke="#3B82F6" stroke-width="2.2"/>
-<path d="M 370 245.0 Q 600.0 245.0 574.0 273 T 537 416 600.0 400" stroke="#334155" stroke-width="2" fill="none"/>
-<path d="M 370 495.0 Q 600.0 495.0 574.0 478 T 537 390 600.0 400" stroke="#334155" stroke-width="2" fill="none"/>
-<path d="M 830 245.0 Q 600.0 245.0 626.0 273 T 537 416 600.0 400" stroke="#334155" stroke-width="2" fill="none"/>
-<path d="M 830 495.0 Q 600.0 495.0 626.0 478 T 537 390 600.0 400" stroke="#334155" stroke-width="2" fill="none"/>
-<circle cx="600.0" cy="400" r="88" fill="#1E3A8A" fill-opacity="0.55" stroke="#E6EDF6" stroke-width="1.8"/>
-<circle cx="600.0" cy="400" r="74" fill="none" stroke="#334155" stroke-width="1"/>
-<text x="600.0" y="356.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#E6EDF6" text-anchor="middle" letter-spacing="1.8">SHARED PRINCIPLES</text>
-<circle cx="548.0" cy="367" r="3.2" fill="#3B82F6"/>
-<text x="560.0" y="378.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#E6EDF6" text-anchor="start">Reliability</text>
-<circle cx="548.0" cy="388" r="3.2" fill="#3B82F6"/>
-<text x="560.0" y="399.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#E6EDF6" text-anchor="start">Maintainability</text>
-<circle cx="548.0" cy="409" r="3.2" fill="#3B82F6"/>
-<text x="560.0" y="420.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#E6EDF6" text-anchor="start">Privacy</text>
-<circle cx="548.0" cy="430" r="3.2" fill="#3B82F6"/>
-<text x="560.0" y="441.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#E6EDF6" text-anchor="start">Data Integrity</text>
-<circle cx="548.0" cy="451" r="3.2" fill="#3B82F6"/>
-<text x="560.0" y="462.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#E6EDF6" text-anchor="start">Usability</text>
-<text x="600.0" y="462.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#94A3B8" text-anchor="middle" letter-spacing="0.4">applied across every project</text>
+<line x1="806" y1="48" x2="820" y2="48" stroke="#3B82F6" stroke-width="2.2"/>
+<text x="828.0" y="52.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.0" fill="#94A3B8" text-anchor="start" letter-spacing="1">REPOSITORY</text>
+<circle cx="944" cy="48" r="4" fill="#3B82F6"/>
+<text x="954.0" y="52.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.0" fill="#94A3B8" text-anchor="start" letter-spacing="1">PRINCIPLE</text>
+<rect x="1068" y="43" width="10" height="10" fill="none" stroke="#E6EDF6" stroke-width="1.6"/>
+<text x="1085.0" y="52.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.0" fill="#94A3B8" text-anchor="start" letter-spacing="1">DOMAIN</text>
+<path d="M 370 245.0 C 460 245.0 450 375 515 375" stroke="#334155" stroke-width="2" fill="none"/>
+<path d="M 370 495.0 C 460 495.0 450 425 515 425" stroke="#334155" stroke-width="2" fill="none"/>
+<path d="M 830 245.0 C 740 245.0 750 375 685 375" stroke="#334155" stroke-width="2" fill="none"/>
+<path d="M 830 495.0 C 740 495.0 750 425 685 425" stroke="#334155" stroke-width="2" fill="none"/>
+<circle cx="600.0" cy="400" r="92" fill="#1E3A8A" fill-opacity="0.55" stroke="#E6EDF6" stroke-width="1.8"/>
+<circle cx="600.0" cy="400" r="78" fill="none" stroke="#334155" stroke-width="1"/>
+<text x="600.0" y="350.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#E6EDF6" text-anchor="middle" letter-spacing="1.8">SHARED PRINCIPLES</text>
+<circle cx="546.0" cy="369" r="3.2" fill="#3B82F6"/>
+<text x="558.0" y="374.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#E6EDF6" text-anchor="start">Reliability</text>
+<circle cx="546.0" cy="389" r="3.2" fill="#3B82F6"/>
+<text x="558.0" y="394.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#E6EDF6" text-anchor="start">Maintainability</text>
+<circle cx="546.0" cy="409" r="3.2" fill="#3B82F6"/>
+<text x="558.0" y="414.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#E6EDF6" text-anchor="start">Privacy</text>
+<circle cx="546.0" cy="429" r="3.2" fill="#3B82F6"/>
+<text x="558.0" y="434.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#E6EDF6" text-anchor="start">Data Integrity</text>
+<circle cx="546.0" cy="449" r="3.2" fill="#3B82F6"/>
+<text x="558.0" y="454.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#E6EDF6" text-anchor="start">Usability</text>
+<text x="600.0" y="514.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#94A3B8" text-anchor="middle" letter-spacing="0.4">applied across every project</text>
 <rect x="40" y="170" width="330" height="150" fill="#0B1220" stroke="#E6EDF6" stroke-width="1.8"/>
 <rect x="40" y="170" width="330" height="150" fill="url(#em-grid)"/>
 <rect x="40" y="170" width="330" height="34" fill="#1E3A8A" fill-opacity="0.5"/>

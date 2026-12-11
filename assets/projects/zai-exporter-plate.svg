@@ -38,5 +38,5 @@
 <path d="M 588 212 C 610 212 628 292 664 292" stroke="#CBD5E1" stroke-width="1.5" fill="none"/>
 <rect x="668" y="279" width="52" height="26" fill="#DBEAFE" fill-opacity="0.6" stroke="#0B1220" stroke-width="1.4"/>
 <text x="694.0" y="296.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.0" fill="#0B1220" text-anchor="middle" letter-spacing="0.8">JSON</text>
-<text x="470.0" y="402.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.0" fill="#0B1220" text-anchor="start" letter-spacing="1">9 EXPORT FORMATS — GENERATED IN-BROWSER</text>
+<text x="764.0" y="402.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.0" fill="#0B1220" text-anchor="end" letter-spacing="1">9 EXPORT FORMATS — GENERATED IN-BROWSER</text>
 </svg>
