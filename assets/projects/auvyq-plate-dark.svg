@@ -1,63 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" width="960" height="240" role="img" aria-labelledby="title desc">
-  <title id="title">AUVYQ architecture diagram (Dark Theme)</title>
-  <desc id="desc">Dark-theme architecture overview of AUVYQ Chrome MV3 extension showing three client-side stages: DNR and cosmetic gate (10 rulesets, 14,347 rules), two-tier URL analyzer with IDN normalization and local ML, and PBKDF2/AES-GCM encrypted vault.</desc>
-  <rect x="1" y="1" width="958" height="238" rx="12" fill="#0B1220" stroke="#263449" stroke-width="1.5"/>
-  <rect x="28" y="1" width="64" height="3" rx="1.5" fill="#60A5FA"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 220" width="720" height="220" role="img" aria-labelledby="title desc">
+  <title id="title">AUVYQ Network Filter Gate &amp; Threat Shield (Dark Theme)</title>
+  <desc id="desc">Dark-theme bespoke diagram of AUVYQ Chrome MV3 extension showing browser requests hitting a 14,347-rule DNR filter gate where trackers are blocked while clean requests pass to an IDN and local ML threat detector and AES-GCM encrypted vault.</desc>
+  <rect x="1" y="1" width="718" height="218" rx="12" fill="#0B1220" stroke="#263449" stroke-width="1.5"/>
+  <rect x="24" y="1" width="60" height="3.5" rx="1.75" fill="#60A5FA"/>
 
   <!-- Left metadata column -->
-  <text x="28" y="48" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" fill="#60A5FA" letter-spacing="1.8">BROWSER SECURITY · MV3</text>
-  <text x="28" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#F1F5F9">AUVYQ</text>
-  <text x="28" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#A1AFC0">Ad blocker, tracker shield &amp;</text>
-  <text x="28" y="133" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#A1AFC0">URL threat detector</text>
-  <rect x="28" y="160" width="256" height="28" rx="6" fill="#172554" stroke="#1E40AF" stroke-width="1"/>
-  <text x="40" y="178" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" fill="#93C5FD">14,347 DNR RULES · 0 RUNTIME DEPS</text>
-  <text x="28" y="212" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#7C8EA6">TYPESCRIPT · VITEST (59 SUITES)</text>
+  <text x="24" y="42" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#60A5FA" letter-spacing="1.6">BROWSER SECURITY</text>
+  <text x="24" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#F1F5F9">AUVYQ</text>
+  <text x="24" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#A1AFC0">Privacy &amp; URL threat shield</text>
+
+  <rect x="24" y="122" width="218" height="30" rx="6" fill="#172554" stroke="#1E40AF" stroke-width="1.2"/>
+  <text x="36" y="142" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#93C5FD">14,347 RULES · 0 DEPS</text>
+
+  <text x="24" y="182" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#A1AFC0">TypeScript · Chrome MV3</text>
+  <text x="24" y="200" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#7C8EA6">59 Vitest Suites · TUF</text>
 
   <!-- Vertical divider -->
-  <line x1="316" y1="28" x2="316" y2="212" stroke="#263449" stroke-width="1.2"/>
+  <line x1="264" y1="24" x2="264" y2="196" stroke="#263449" stroke-width="1.2"/>
 
-  <!-- Pipeline header -->
-  <text x="340" y="42" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#7C8EA6" letter-spacing="1.4">CLIENT-SIDE PIPELINE</text>
-  <text x="932" y="42" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#60A5FA" text-anchor="end" letter-spacing="1.2">100% ON-DEVICE</text>
+  <!-- Bespoke Filter Gate visual -->
+  <text x="284" y="34" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#7C8EA6" letter-spacing="1.2">REQUESTS</text>
+  <text x="696" y="34" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#60A5FA" text-anchor="end" letter-spacing="1.1">100% ON-DEVICE</text>
 
-  <!-- Stage 1 -->
-  <rect x="340" y="58" width="176" height="128" rx="8" fill="#111C2E" stroke="#263449" stroke-width="1.2"/>
-  <rect x="340" y="58" width="176" height="28" rx="8" fill="#172554"/>
-  <rect x="340" y="78" width="176" height="8" fill="#172554"/>
-  <text x="354" y="76" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#60A5FA">01 · NETWORK GATE</text>
-  <text x="354" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#F1F5F9">DNR + Cosmetic</text>
-  <text x="354" y="131" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#A1AFC0">10 compiled rulesets</text>
-  <text x="354" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#A1AFC0">DOM &amp; scriptlet shields</text>
-  <text x="354" y="172" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#7C8EA6">declarativeNetRequest</text>
+  <!-- DNR Gate Bar -->
+  <rect x="424" y="54" width="16" height="128" rx="4" fill="#F1F5F9"/>
+  <text x="432" y="202" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#F1F5F9" text-anchor="middle">DNR GATE</text>
 
-  <!-- Arrow 1 -->
-  <line x1="521" y1="122" x2="540" y2="122" stroke="#60A5FA" stroke-width="1.8"/>
-  <polygon points="545,122 538,118 538,126" fill="#60A5FA"/>
+  <!-- Blocked streams -->
+  <text x="406" y="61" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#60A5FA" text-anchor="end">BLOCKED</text>
+  <line x1="284" y1="74" x2="412" y2="74" stroke="#E2E8F0" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="412" cy="74" r="5.5" fill="#60A5FA"/>
 
-  <!-- Stage 2 -->
-  <rect x="548" y="58" width="176" height="128" rx="8" fill="#111C2E" stroke="#263449" stroke-width="1.2"/>
-  <rect x="548" y="58" width="176" height="28" rx="8" fill="#172554"/>
-  <rect x="548" y="78" width="176" height="8" fill="#172554"/>
-  <text x="562" y="76" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#60A5FA">02 · THREAT CHECK</text>
-  <text x="562" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#F1F5F9">Two-Tier Detector</text>
-  <text x="562" y="131" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#A1AFC0">IDN &amp; URL heuristics</text>
-  <text x="562" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#A1AFC0">Advisory local ML model</text>
-  <text x="562" y="172" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#7C8EA6">idn.ts · tier1.ts</text>
+  <line x1="284" y1="122" x2="412" y2="122" stroke="#E2E8F0" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="412" cy="122" r="5.5" fill="#60A5FA"/>
 
-  <!-- Arrow 2 -->
-  <line x1="729" y1="122" x2="748" y2="122" stroke="#60A5FA" stroke-width="1.8"/>
-  <polygon points="753,122 746,118 746,126" fill="#60A5FA"/>
+  <line x1="284" y1="170" x2="412" y2="170" stroke="#E2E8F0" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="412" cy="170" r="5.5" fill="#60A5FA"/>
 
-  <!-- Stage 3 -->
-  <rect x="756" y="58" width="176" height="128" rx="8" fill="#111C2E" stroke="#263449" stroke-width="1.2"/>
-  <rect x="756" y="58" width="176" height="28" rx="8" fill="#172554"/>
-  <rect x="756" y="78" width="176" height="8" fill="#172554"/>
-  <text x="770" y="76" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#60A5FA">03 · INTEGRITY</text>
-  <text x="770" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#F1F5F9">Vault &amp; Updates</text>
-  <text x="770" y="131" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#A1AFC0">PBKDF2 + AES-GCM-256</text>
-  <text x="770" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#A1AFC0">TUF artifact verification</text>
-  <text x="770" y="172" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#7C8EA6">vault.ts · tuf.ts</text>
+  <!-- Allowed streams -->
+  <line x1="284" y1="96" x2="424" y2="96" stroke="#475569" stroke-width="2.2"/>
+  <line x1="440" y1="96" x2="494" y2="96" stroke="#475569" stroke-width="2.2" stroke-dasharray="5 4"/>
+  <polygon points="500,96 492,92 492,100" fill="#7C8EA6"/>
 
-  <!-- Pipeline footer -->
-  <text x="340" y="212" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#7C8EA6">VERIFIED WITH ESLINT · TSC --NOEMIT · PLAYWRIGHT &amp; AXE-CORE E2E QA</text>
+  <line x1="284" y1="148" x2="424" y2="148" stroke="#475569" stroke-width="2.2"/>
+  <line x1="440" y1="148" x2="494" y2="148" stroke="#475569" stroke-width="2.2" stroke-dasharray="5 4"/>
+  <polygon points="500,148 492,144 492,152" fill="#7C8EA6"/>
+
+  <!-- Right-hand security modules -->
+  <rect x="504" y="62" width="192" height="56" rx="8" fill="#111C2E" stroke="#334155" stroke-width="1.3"/>
+  <text x="518" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F1F5F9">URL Threat Check</text>
+  <text x="518" y="106" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#A1AFC0">IDN · Heuristics · ML</text>
+
+  <rect x="504" y="130" width="192" height="56" rx="8" fill="#111C2E" stroke="#334155" stroke-width="1.3"/>
+  <text x="518" y="154" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F1F5F9">Encrypted Vault</text>
+  <text x="518" y="174" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#A1AFC0">PBKDF2 · AES-GCM-256</text>
 </svg>

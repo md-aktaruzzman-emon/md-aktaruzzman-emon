@@ -1,63 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" width="960" height="240" role="img" aria-labelledby="title desc">
-  <title id="title">Scaneliq architecture diagram (Light Theme)</title>
-  <desc id="desc">Architecture overview of Scaneliq offline-first Android document scanner in Flutter and Kotlin, showing local scan capture, dual Bengali Tesseract and ML Kit Latin OCR, and SQLite FTS5 indexing currently undergoing reliability hardening.</desc>
-  <rect x="1" y="1" width="958" height="238" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
-  <rect x="28" y="1" width="64" height="3" rx="1.5" fill="#2563EB"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 220" width="720" height="220" role="img" aria-labelledby="title desc">
+  <title id="title">Scaneliq Dual-OCR Scan Frame (Light Theme)</title>
+  <desc id="desc">Bespoke diagram of Scaneliq offline-first Android document scanner showing a cropped document scan frame with highlighted bilingual OCR band feeding into Kotlin Tesseract Bengali OCR, ML Kit Latin OCR, and SQLite FTS5 indexing.</desc>
+  <rect x="1" y="1" width="718" height="218" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="24" y="1" width="60" height="3.5" rx="1.75" fill="#2563EB"/>
 
   <!-- Left metadata column -->
-  <text x="28" y="48" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" fill="#2563EB" letter-spacing="1.8">ANDROID · FLUTTER + KOTLIN</text>
-  <text x="28" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#0F172A">Scaneliq</text>
-  <text x="28" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#475569">Offline-first document scanner</text>
-  <text x="28" y="133" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#475569">with Bengali &amp; English OCR</text>
-  <rect x="28" y="160" width="256" height="28" rx="6" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
-  <text x="40" y="178" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" fill="#1D4ED8">ACTIVE WIP · RELIABILITY PASS</text>
-  <text x="28" y="212" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#64748B">DART · KOTLIN · SQLITE FTS5 · PDF</text>
+  <text x="24" y="42" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#2563EB" letter-spacing="1.6">ANDROID · FLUTTER</text>
+  <text x="24" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#0F172A">Scaneliq</text>
+  <text x="24" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#475569">Offline document scanner</text>
+
+  <rect x="24" y="122" width="218" height="30" rx="6" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.2"/>
+  <text x="36" y="142" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#1D4ED8">ACTIVE WIP · HARDENING</text>
+
+  <text x="24" y="182" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#475569">Dart · Kotlin · SQLite FTS5</text>
+  <text x="24" y="200" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#64748B">74 Dart · 34 Test Files</text>
 
   <!-- Vertical divider -->
-  <line x1="316" y1="28" x2="316" y2="212" stroke="#E2E8F0" stroke-width="1.2"/>
+  <line x1="264" y1="24" x2="264" y2="196" stroke="#E2E8F0" stroke-width="1.2"/>
 
-  <!-- Pipeline header -->
-  <text x="340" y="42" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#64748B" letter-spacing="1.4">ON-DEVICE ARCHITECTURE</text>
-  <text x="932" y="42" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#2563EB" text-anchor="end" letter-spacing="1.2">OFFLINE-FIRST</text>
+  <!-- Bespoke Dual-OCR Scan Frame visual -->
+  <text x="284" y="34" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#64748B" letter-spacing="1.2">SCAN CAPTURE</text>
+  <text x="696" y="34" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#2563EB" text-anchor="end" letter-spacing="1.1">OFFLINE DUAL OCR</text>
 
-  <!-- Stage 1 -->
-  <rect x="340" y="58" width="176" height="128" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
-  <rect x="340" y="58" width="176" height="28" rx="8" fill="#EFF6FF"/>
-  <rect x="340" y="78" width="176" height="8" fill="#EFF6FF"/>
-  <text x="354" y="76" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#2563EB">01 · CAPTURE</text>
-  <text x="354" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#0F172A">Scan &amp; Enhance</text>
-  <text x="354" y="131" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">Document edge detection</text>
-  <text x="354" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">Multi-page local storage</text>
-  <text x="354" y="172" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#64748B">Flutter · Riverpod</text>
+  <!-- Crop frame brackets -->
+  <g stroke="#2563EB" stroke-width="2.2" fill="none" stroke-linecap="round">
+    <path d="M 288 64 V 50 H 302"/>
+    <path d="M 412 50 H 426 V 64"/>
+    <path d="M 288 176 V 190 H 302"/>
+    <path d="M 412 190 H 426 V 176"/>
+  </g>
 
-  <!-- Arrow 1 -->
-  <line x1="521" y1="122" x2="540" y2="122" stroke="#2563EB" stroke-width="1.8"/>
-  <polygon points="545,122 538,118 538,126" fill="#2563EB"/>
+  <!-- Document page inside scan frame -->
+  <rect x="296" y="56" width="122" height="128" rx="4" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.6"/>
+  <rect x="310" y="70" width="68" height="8" rx="2" fill="#CBD5E1"/>
+  <!-- Highlighted OCR scan band -->
+  <rect x="286" y="88" width="142" height="48" rx="5" fill="#DBEAFE" fill-opacity="0.55" stroke="#2563EB" stroke-width="1.6" stroke-dasharray="6 4"/>
+  <rect x="310" y="99" width="90" height="8" rx="2" fill="#2563EB"/>
+  <rect x="310" y="117" width="72" height="8" rx="2" fill="#2563EB"/>
+  <!-- Lower unhighlighted lines -->
+  <rect x="310" y="147" width="84" height="8" rx="2" fill="#CBD5E1"/>
+  <rect x="310" y="164" width="54" height="8" rx="2" fill="#CBD5E1"/>
+  <text x="357" y="206" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#2563EB" text-anchor="middle">BN + EN OCR</text>
 
-  <!-- Stage 2 -->
-  <rect x="548" y="58" width="176" height="128" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
-  <rect x="548" y="58" width="176" height="28" rx="8" fill="#EFF6FF"/>
-  <rect x="548" y="78" width="176" height="8" fill="#EFF6FF"/>
-  <text x="562" y="76" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#2563EB">02 · DUAL OCR</text>
-  <text x="562" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#0F172A">Bengali + Latin</text>
-  <text x="562" y="131" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">Kotlin Tesseract bridge</text>
-  <text x="562" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">Google ML Kit (Latin)</text>
-  <text x="562" y="172" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#64748B">ben + eng traineddata</text>
+  <!-- Branching connectors to Dual OCR & Vault cards -->
+  <path d="M 428 112 C 448 112 448 86 468 86" stroke="#2563EB" stroke-width="1.8" fill="none"/>
+  <polygon points="472,86 465,82 465,90" fill="#2563EB"/>
+  <path d="M 428 112 C 448 112 448 156 468 156" stroke="#94A3B8" stroke-width="1.8" fill="none"/>
+  <polygon points="472,156 465,152 465,160" fill="#64748B"/>
 
-  <!-- Arrow 2 -->
-  <line x1="729" y1="122" x2="748" y2="122" stroke="#2563EB" stroke-width="1.8"/>
-  <polygon points="753,122 746,118 746,126" fill="#2563EB"/>
+  <!-- Right-hand OCR & Storage cards -->
+  <rect x="474" y="56" width="222" height="60" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="488" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Dual On-Device OCR</text>
+  <text x="488" y="101" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#475569">BN Tesseract · EN ML Kit</text>
 
-  <!-- Stage 3 -->
-  <rect x="756" y="58" width="176" height="128" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
-  <rect x="756" y="58" width="176" height="28" rx="8" fill="#EFF6FF"/>
-  <rect x="756" y="78" width="176" height="8" fill="#EFF6FF"/>
-  <text x="770" y="76" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#2563EB">03 · VAULT &amp; PDF</text>
-  <text x="770" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#0F172A">Search &amp; Export</text>
-  <text x="770" y="131" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">SQLite FTS5 indexing</text>
-  <text x="770" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">PDF &amp; encrypted backup</text>
-  <text x="770" y="172" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#64748B">audit fixes in progress</text>
-
-  <!-- Pipeline footer -->
-  <text x="340" y="212" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#64748B">74 DART FILES · 34 TEST FILES · DOCUMENTED SOURCE AUDIT UNDER REPAIR</text>
+  <rect x="474" y="128" width="222" height="60" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
+  <text x="488" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">SQLite FTS5 &amp; PDF</text>
+  <text x="488" y="173" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#475569">Local vault · audit fixes active</text>
 </svg>

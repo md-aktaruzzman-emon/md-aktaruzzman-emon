@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/identity/emon-masthead-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/identity/emon-masthead.svg">
-    <img src="assets/identity/emon-masthead.svg" alt="Md. Aktaruzzman Emon — Software Engineering Portfolio header with EmOn monogram, B.Sc. in CSE at University of Asia Pacific (Class of 2029), and focus areas" width="860">
+    <img src="assets/identity/emon-masthead.svg" alt="Md. Aktaruzzman Emon — Developer Portfolio header with EmOn monogram, UAP CSE Class of 2029, building privacy-first tools and practical software systems" width="760">
   </picture>
 </p>
 
@@ -21,95 +21,100 @@
 
 ## Featured Projects
 
-### 1. AUVYQ — Privacy-First Ad Blocker & URL Threat Detector
+### 1. [AUVYQ](https://github.com/md-aktaruzzman-emon/AUVYQ-ad-blocker-Extension) — Privacy-First Ad Blocker & URL Threat Detector
 
 <p>
   <a href="https://github.com/md-aktaruzzman-emon/AUVYQ-ad-blocker-Extension">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/projects/auvyq-plate-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/projects/auvyq-plate.svg">
-      <img src="assets/projects/auvyq-plate.svg" alt="AUVYQ architecture diagram showing three on-device stages: DNR and cosmetic gate (14,347 rules), two-tier URL threat detector with IDN checks and local ML, and PBKDF2/AES-GCM encrypted vault" width="840">
+      <img src="assets/projects/auvyq-plate.svg" alt="AUVYQ diagram showing browser requests hitting a 14,347-rule DNR filter gate, with clean requests checked by IDN and local ML heuristics alongside an AES-GCM encrypted vault" width="760">
     </picture>
   </a>
 </p>
 
-Chrome Manifest V3 extension that keeps all network filtering and threat scoring strictly on-device. Compiles upstream filter lists offline into 10 DNR rulesets (14,347 rules counted from source) alongside cosmetic/scriptlet filtering, IDN homograph normalization, a two-tier URL detector (deterministic heuristics plus an advisory local ML classifier), PBKDF2-SHA256 / AES-GCM-256 vault storage, and TUF-style update artifact verification.
+Chrome Manifest V3 extension that keeps all network filtering, threat scoring, and storage strictly on-device.
 
-- **Stack:** TypeScript · Chrome Manifest V3 · declarativeNetRequest · Web Crypto · Vitest (59 test suites) · Playwright / axe-core
-- **Status:** Active development (`v0.4.0`, zero runtime npm dependencies) · **Source:** [AUVYQ-ad-blocker-Extension](https://github.com/md-aktaruzzman-emon/AUVYQ-ad-blocker-Extension)
+- **Offline-compiled filtering:** 10 DNR rulesets (14,347 rules counted from source) plus cosmetic and scriptlet shields.
+- **Two-tier URL analysis:** IDN homograph normalization and deterministic heuristics paired with an advisory local ML classifier.
+- **Security & test rigor:** `PBKDF2-SHA256` → `AES-GCM-256` vault, TUF-style artifact verification, zero runtime npm dependencies, and 59 Vitest suites.
+
+**Stack:** TypeScript · Chrome MV3 · declarativeNetRequest · Web Crypto · Vitest · Playwright / axe-core<br>
+**Status:** Active development (`v0.4.0`) · [View source →](https://github.com/md-aktaruzzman-emon/AUVYQ-ad-blocker-Extension)
 
 ---
 
-### 2. Z.ai Chat Exporter — Client-Side AI Conversation Archiving
+### 2. [Z.ai Chat Exporter](https://github.com/md-aktaruzzman-emon/Z.ai-Chat-Exporter) — Client-Side AI Conversation Archiving
 
 <p>
   <a href="https://github.com/md-aktaruzzman-emon/Z.ai-Chat-Exporter">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/projects/zai-exporter-plate-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/projects/zai-exporter-plate.svg">
-      <img src="assets/projects/zai-exporter-plate.svg" alt="Z.ai Chat Exporter architecture diagram showing virtualized DOM scraping, offscreen pdf-lib/docx/KaTeX rendering, and 9 local export formats" width="840">
+      <img src="assets/projects/zai-exporter-plate.svg" alt="Z.ai Chat Exporter diagram showing a virtualized chat scroll scraper feeding a client-side MV3 offscreen engine fanning out to PDF, DOCX, Markdown, HTML, JSON, and 4 additional formats" width="760">
     </picture>
   </a>
 </p>
 
-Chrome Manifest V3 extension that captures long, virtualized-scroll AI conversations and renders them entirely in-browser with zero external network requests. Exports to 9 formats (selectable-text PDF, raster PDF, DOCX, Markdown, HTML, JSON, PNG, CSV, TXT) with structured table layout, KaTeX math rendering, and optional PII redaction.
+Chrome Manifest V3 extension that captures long, virtualized-scroll chats and exports documents completely in-browser.
 
-- **Stack:** JavaScript · Chrome Manifest V3 (Offscreen API) · pdf-lib · docx · KaTeX (12 test files)
-- **Status:** Paused at `v2.1.0` · **Source:** [Z.ai-Chat-Exporter](https://github.com/md-aktaruzzman-emon/Z.ai-Chat-Exporter)
+- **Nine local export formats:** Selectable-text PDF, raster PDF, DOCX, Markdown, HTML, JSON, PNG, CSV, and TXT—with zero external network requests.
+- **High-fidelity formatting:** Preserves complex tables, renders KaTeX equations cleanly, and supports optional client-side PII redaction.
+
+**Stack:** JavaScript · Chrome MV3 (Offscreen API) · `pdf-lib` · `docx` · KaTeX (12 test files)<br>
+**Status:** Paused at `v2.1.0` · [View source →](https://github.com/md-aktaruzzman-emon/Z.ai-Chat-Exporter)
 
 ---
 
-### 3. Scaneliq — Offline-First Android Document Scanner
+### 3. [Scaneliq](https://github.com/md-aktaruzzman-emon/Scaneliq-Doc-Scanner) — Offline-First Android Document Scanner
 
 <p>
   <a href="https://github.com/md-aktaruzzman-emon/Scaneliq-Doc-Scanner">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/projects/scaneliq-plate-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/projects/scaneliq-plate.svg">
-      <img src="assets/projects/scaneliq-plate.svg" alt="Scaneliq architecture diagram showing local document capture, dual Bengali Tesseract Kotlin bridge and ML Kit Latin OCR, and SQLite FTS5 indexing under reliability hardening" width="840">
+      <img src="assets/projects/scaneliq-plate.svg" alt="Scaneliq diagram showing a cropped document scan frame with highlighted bilingual OCR band feeding into Kotlin Tesseract Bengali OCR, ML Kit Latin OCR, and SQLite FTS5 indexing" width="760">
     </picture>
   </a>
 </p>
 
-Android document scanner focused on offline Bengali and English OCR without cloud dependencies. Pairs a native Kotlin Tesseract bridge (`ben.traineddata`) with Google ML Kit for Latin text, SQLite FTS5 full-text indexing, and local PDF export. Currently undergoing a reliability pass driven by a full 74-file static source audit (fixing SQLite cascade updates, resized PDF OCR coordinate alignment, and multi-page editor persistence).
+Offline Android document scanner pairing native Bengali OCR and Latin OCR without cloud storage dependencies.
 
-- **Stack:** Flutter · Dart · Kotlin (`tesseract4android`) · Google ML Kit · SQLite FTS5 · Riverpod (34 test files)
-- **Status:** Active work in progress (reliability & regression-test hardening) · **Source:** [Scaneliq-Doc-Scanner](https://github.com/md-aktaruzzman-emon/Scaneliq-Doc-Scanner)
+- **Dual on-device OCR:** Native Kotlin Tesseract bridge (`ben.traineddata`) for Bengali alongside Google ML Kit for Latin text, indexed in SQLite FTS5.
+- **Transparent hardening pass:** Currently converting a 74-file static source audit (SQLite cascade updates, resized PDF OCR box scaling, and multi-page editor wiring) into regression tests.
+
+**Stack:** Flutter · Dart · Kotlin (`tesseract4android`) · Google ML Kit · SQLite FTS5 · Riverpod (34 test files)<br>
+**Status:** Active WIP (reliability & regression hardening) · [View source →](https://github.com/md-aktaruzzman-emon/Scaneliq-Doc-Scanner)
 
 ---
 
-### 4. Food-Flow — Expiry-Aware Food Rescue Platform *(Team Project)*
+### 4. [Food-Flow](https://github.com/md-aktaruzzman-emon/Food-Flow-Wabside-) — Expiry-Aware Food Rescue Platform *(Team Project)*
 
-<table>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/md-aktaruzzman-emon/Food-Flow-Wabside-">
-        <img src="assets/projects/foodflow-home.png" alt="Food-Flow homepage screenshot showing live rescue overview and surplus food sharing workflow" width="100%">
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/md-aktaruzzman-emon/Food-Flow-Wabside-">
-        <img src="assets/projects/foodflow-donor.png" alt="Food-Flow donor dashboard screenshot showing active food listings, expiry countdowns, and claim management" width="100%">
-      </a>
-    </td>
-  </tr>
-</table>
+<p>
+  <a href="https://github.com/md-aktaruzzman-emon/Food-Flow-Wabside-"><img src="assets/projects/foodflow-home.png" alt="Food-Flow homepage screenshot showing live rescue overview and surplus food sharing workflow" width="376"></a>
+  <a href="https://github.com/md-aktaruzzman-emon/Food-Flow-Wabside-"><img src="assets/projects/foodflow-donor.png" alt="Food-Flow donor dashboard screenshot showing active food listings, expiry countdowns, and claim management" width="376"></a>
+</p>
 
-Collaborative university web platform connecting surplus food donors with recipients and NGOs before items expire. Supports pickup windows, concurrency-safe partial claims (`transaction.atomic()` + `select_for_update()`), and 8-character pickup verification codes. Built as a team project—I maintain the repository and authored the modernized Django architecture, 5-app test suite, and documentation.
+Collaborative university web platform connecting surplus food donors with NGOs and recipients before items expire.
 
-- **Stack:** Python · Django 5 · SQLite · HTML/CSS · Vanilla JavaScript
-- **Status:** Completed academic team project (Nov 2026) · **Source:** [Food-Flow-Wabside-](https://github.com/md-aktaruzzman-emon/Food-Flow-Wabside-)
+- **Safe pickup workflows:** Expiry-tracked listings, concurrency-safe partial claims (`transaction.atomic()` + `select_for_update()`), and 8-character pickup verification codes.
+- **My role:** Repository maintainer; authored the modernized Django 5 architecture, 5-app test suite, and technical documentation.
+
+**Stack:** Python · Django 5 · SQLite · HTML / CSS · Vanilla JavaScript<br>
+**Status:** Completed academic team project (Nov 2026) · [View source →](https://github.com/md-aktaruzzman-emon/Food-Flow-Wabside-)
 
 ---
 
 ## Technologies & Focus
 
-| Area | Demonstrated in Projects | Studying & Foundations |
-| :--- | :--- | :--- |
-| **Languages** | TypeScript, JavaScript, Dart, Python, Kotlin, SQL | C, C++, Java |
-| **Application & Web** | Chrome Extensions (MV3), Flutter / Android, Django 5, HTML / CSS | Responsive & accessible UI patterns |
-| **Data & Tooling** | SQLite (FTS5), Relational Schema Design, Git, GitHub Actions, Vitest, Linux | Systems programming in C/C++ |
-| **Security & Privacy** | DNR network filtering, Web Crypto (`PBKDF2`, `AES-GCM`), local-first design | Defensive security & secure coding fundamentals |
+**Demonstrated in Projects**
+- **Languages:** TypeScript, JavaScript, Dart, Python, Kotlin, SQL
+- **Application & Web:** Chrome Extensions (MV3), Flutter / Android, Django 5, HTML / CSS
+- **Data & Tooling:** SQLite (FTS5), relational schema design, Git, GitHub Actions, Vitest, Linux
+- **Security & Privacy:** DNR network filtering, Web Crypto (`PBKDF2`, `AES-GCM`), local-first architecture
+
+**Studying & Foundations**
+- C, C++, Java · Systems programming · Data structures & algorithms · Defensive security fundamentals
 
 ---
 
@@ -123,7 +128,7 @@ Collaborative university web platform connecting surplus food donors with recipi
 
 ## Additional Projects
 
-- **[Database-Project (DRMS)](https://github.com/md-aktaruzzman-emon/Database-Project)** — 14-table SQL Server relational database schema for disaster-relief resource coordination, with DDL, seed data, integrity constraints, analytic queries, and a static schema browser.
+- **[Database-Project (DRMS)](https://github.com/md-aktaruzzman-emon/Database-Project)** — 14-table SQL Server relational schema for disaster-relief coordination (DDL, seed data, integrity constraints, analytic queries, and static schema browser).
 - **[My-journey-of-learning-DSA-](https://github.com/md-aktaruzzman-emon/My-journey-of-learning-DSA-)** — From-scratch C and C++ implementations of arrays, singly/doubly linked lists, stacks, queues, circular queues, min/max heaps, and binary trees.
 
 ---

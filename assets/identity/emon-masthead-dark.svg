@@ -1,35 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="1200" height="210" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 176" width="720" height="176" role="img" aria-labelledby="title desc">
   <title id="title">Md. Aktaruzzman Emon — Developer Portfolio Header (Dark Theme)</title>
-  <desc id="desc">Dark-theme header for Md. Aktaruzzman Emon featuring the EmOn monogram, Computer Science undergraduate positioning at University of Asia Pacific (Class of 2029), and core software engineering focus areas.</desc>
-  <rect x="1" y="1" width="1198" height="208" rx="12" fill="#0B1220" stroke="#263449" stroke-width="1.5"/>
-  <rect x="36" y="1" width="88" height="3" rx="1.5" fill="#60A5FA"/>
+  <desc id="desc">Dark-theme header for Md. Aktaruzzman Emon featuring the EmOn monogram, University of Asia Pacific CSE Class of 2029, and focus on privacy-first tools and practical software systems.</desc>
+  <rect x="1" y="1" width="718" height="174" rx="12" fill="#0B1220" stroke="#263449" stroke-width="1.5"/>
+  <rect x="28" y="1" width="76" height="3.5" rx="1.75" fill="#60A5FA"/>
 
-  <!-- Monogram frame -->
-  <rect x="36" y="39" width="132" height="132" rx="10" fill="#111C2E" stroke="#263449" stroke-width="1.5"/>
-  <g transform="translate(0, 9) scale(0.48)">
-    <g stroke="#F1F5F9" stroke-width="24" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Subtle architectural corner registration marks -->
+  <g stroke="#334155" stroke-width="1.3" fill="none">
+    <path d="M 12 20 V 12 H 20"/>
+    <path d="M 708 20 V 12 H 700"/>
+    <path d="M 12 156 V 164 H 20"/>
+    <path d="M 708 156 V 164 H 700"/>
+  </g>
+
+  <!-- Monogram emblem frame -->
+  <rect x="28" y="36" width="104" height="104" rx="10" fill="#111C2E" stroke="#334155" stroke-width="1.4"/>
+  <g transform="translate(-1, 12) scale(0.38)">
+    <g stroke="#F1F5F9" stroke-width="25" fill="none" stroke-linecap="round" stroke-linejoin="round">
       <path d="M 130 108 V 292"/>
       <path d="M 130 108 H 232"/>
       <path d="M 130 200 H 204"/>
       <path d="M 130 292 H 232"/>
     </g>
-    <path d="M 232 108 C 316 108 316 200 232 200 C 316 200 316 292 232 292" stroke="#60A5FA" stroke-width="13" fill="none" stroke-linecap="round"/>
-    <circle cx="232" cy="108" r="6.5" fill="#60A5FA"/>
-    <circle cx="232" cy="200" r="6.5" fill="#60A5FA"/>
-    <circle cx="232" cy="292" r="6.5" fill="#60A5FA"/>
+    <path d="M 232 108 C 316 108 316 200 232 200 C 316 200 316 292 232 292" stroke="#60A5FA" stroke-width="14" fill="none" stroke-linecap="round"/>
+    <circle cx="232" cy="108" r="7" fill="#60A5FA"/>
+    <circle cx="232" cy="200" r="7" fill="#60A5FA"/>
+    <circle cx="232" cy="292" r="7" fill="#60A5FA"/>
   </g>
 
-  <!-- Primary Identity -->
-  <text x="200" y="64" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" fill="#60A5FA" letter-spacing="2.2">EMON · SOFTWARE ENGINEERING PORTFOLIO</text>
-  <text x="200" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="33" font-weight="700" fill="#F1F5F9" letter-spacing="-0.4">Md. Aktaruzzman Emon</text>
-  <text x="200" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#A1AFC0">Computer Science undergraduate building privacy-conscious tools and practical systems.</text>
-  <text x="200" y="166" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#7C8EA6" letter-spacing="1.1">BROWSER SYSTEMS  ·  LOCAL-FIRST APPS  ·  DEFENSIVE SECURITY  ·  DATA STRUCTURES</text>
+  <!-- Identity Lockup -->
+  <text x="156" y="48" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#60A5FA" letter-spacing="1.8">EMON · PORTFOLIO</text>
+  <text x="692" y="48" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" fill="#A1AFC0" text-anchor="end" letter-spacing="0.8">UAP · CSE '29 · DHAKA</text>
 
-  <!-- Academic Context Column -->
-  <line x1="916" y1="39" x2="916" y2="171" stroke="#263449" stroke-width="1.2"/>
-  <text x="942" y="62" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#7C8EA6" letter-spacing="1.4">PROGRAM</text>
-  <text x="942" y="81" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#F1F5F9">B.Sc. in CSE · Class of 2029</text>
-  <text x="942" y="112" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#7C8EA6" letter-spacing="1.4">INSTITUTION</text>
-  <text x="942" y="131" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#F1F5F9">University of Asia Pacific</text>
-  <text x="942" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#A1AFC0">Dhaka, Bangladesh</text>
+  <text x="156" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#F1F5F9" letter-spacing="-0.4">Md. Aktaruzzman Emon</text>
+  <text x="156" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#A1AFC0">Building privacy-first tools &amp; practical software systems.</text>
+
+  <line x1="156" y1="131" x2="692" y2="131" stroke="#263449" stroke-width="1"/>
+  <text x="156" y="151" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#A1AFC0" letter-spacing="0.4">Browser Systems  ·  Local-First Apps  ·  Defensive Security</text>
 </svg>
