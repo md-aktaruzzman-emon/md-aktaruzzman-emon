@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/identity/emon-masthead-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/identity/emon-masthead.svg">
-    <img src="assets/identity/emon-masthead.svg" alt="Md. Aktaruzzman Emon — Developer Portfolio header with EmOn monogram, UAP CSE Class of 2029, building privacy-first tools and practical software systems" width="760">
+    <img src="assets/identity/emon-masthead.svg" alt="Md. Aktaruzzman Emon — Developer Portfolio header with EmOn monogram, CS undergraduate and open-source builder of privacy-first tools and practical software systems" width="760">
   </picture>
 </p>
 

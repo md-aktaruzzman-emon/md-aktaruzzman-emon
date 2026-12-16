@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 176" width="720" height="176" role="img" aria-labelledby="title desc">
   <title id="title">Md. Aktaruzzman Emon — Developer Portfolio Header (Dark Theme)</title>
-  <desc id="desc">Dark-theme header for Md. Aktaruzzman Emon featuring the EmOn monogram, University of Asia Pacific CSE Class of 2029, and focus on privacy-first tools and practical software systems.</desc>
+  <desc id="desc">Dark-theme header for Md. Aktaruzzman Emon featuring the EmOn monogram, CS undergraduate and open-source positioning, and focus on privacy-first tools and practical software systems.</desc>
   <rect x="1" y="1" width="718" height="174" rx="12" fill="#0B1220" stroke="#263449" stroke-width="1.5"/>
   <rect x="28" y="1" width="76" height="3.5" rx="1.75" fill="#60A5FA"/>
 
@@ -29,7 +29,7 @@
 
   <!-- Identity Lockup -->
   <text x="156" y="48" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#60A5FA" letter-spacing="1.8">EMON · PORTFOLIO</text>
-  <text x="692" y="48" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" fill="#A1AFC0" text-anchor="end" letter-spacing="0.8">UAP · CSE '29 · DHAKA</text>
+  <text x="692" y="48" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" fill="#A1AFC0" text-anchor="end" letter-spacing="0.8">CS UNDERGRADUATE · OPEN SOURCE</text>
 
   <text x="156" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#F1F5F9" letter-spacing="-0.4">Md. Aktaruzzman Emon</text>
   <text x="156" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#A1AFC0">Building privacy-first tools &amp; practical software systems.</text>
