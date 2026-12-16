@@ -1,57 +1,57 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 220" width="720" height="220" role="img" aria-labelledby="title desc">
   <title id="title">AUVYQ Network Filter Gate &amp; Threat Shield (Light Theme)</title>
   <desc id="desc">Bespoke diagram of AUVYQ Chrome MV3 extension showing browser requests hitting a 14,347-rule DNR filter gate where trackers are blocked while clean requests pass to an IDN and local ML threat detector and AES-GCM encrypted vault.</desc>
-  <rect x="1" y="1" width="718" height="218" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
-  <rect x="24" y="1" width="60" height="3.5" rx="1.75" fill="#2563EB"/>
+  <rect x="1" y="1" width="718" height="218" rx="12" fill="#F8FAFF" stroke="#DDE4F2" stroke-width="1.5"/>
+  <rect x="24" y="1" width="60" height="3.5" rx="1.75" fill="#2457C5"/>
 
   <!-- Left metadata column -->
-  <text x="24" y="42" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#2563EB" letter-spacing="1.6">BROWSER SECURITY</text>
-  <text x="24" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#0F172A">AUVYQ</text>
-  <text x="24" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#475569">Privacy &amp; URL threat shield</text>
+  <text x="24" y="42" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#2457C5" letter-spacing="1.6">BROWSER SECURITY</text>
+  <text x="24" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#11172F">AUVYQ</text>
+  <text x="24" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#45516B">Privacy &amp; URL threat shield</text>
 
-  <rect x="24" y="122" width="218" height="30" rx="6" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.2"/>
-  <text x="36" y="142" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#1D4ED8">14,347 RULES · 0 DEPS</text>
+  <rect x="24" y="122" width="218" height="30" rx="6" fill="#EAF2FF" stroke="#DDE4F2" stroke-width="1.2"/>
+  <text x="36" y="142" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" fill="#2457C5">14,347 RULES · 0 DEPS</text>
 
-  <text x="24" y="182" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#475569">TypeScript · Chrome MV3</text>
-  <text x="24" y="200" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#64748B">59 Vitest Suites · TUF</text>
+  <text x="24" y="182" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#45516B">TypeScript · Chrome MV3</text>
+  <text x="24" y="200" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#45516B">59 Vitest Suites · TUF</text>
 
   <!-- Vertical divider -->
-  <line x1="264" y1="24" x2="264" y2="196" stroke="#E2E8F0" stroke-width="1.2"/>
+  <line x1="264" y1="24" x2="264" y2="196" stroke="#DDE4F2" stroke-width="1.2"/>
 
   <!-- Bespoke Filter Gate visual -->
-  <text x="284" y="34" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#64748B" letter-spacing="1.2">REQUESTS</text>
-  <text x="696" y="34" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#2563EB" text-anchor="end" letter-spacing="1.1">100% ON-DEVICE</text>
+  <text x="284" y="34" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" fill="#45516B" letter-spacing="1.2">REQUESTS</text>
+  <text x="696" y="34" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#6B35B5" text-anchor="end" letter-spacing="1.1">100% ON-DEVICE</text>
 
   <!-- DNR Gate Bar -->
-  <rect x="424" y="54" width="16" height="128" rx="4" fill="#0F172A"/>
-  <text x="432" y="202" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#0F172A" text-anchor="middle">DNR GATE</text>
+  <rect x="424" y="54" width="16" height="128" rx="4" fill="#11172F"/>
+  <text x="432" y="202" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#11172F" text-anchor="middle">DNR GATE</text>
 
   <!-- Blocked streams (stop at gate with blue dot) -->
-  <text x="406" y="61" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#2563EB" text-anchor="end">BLOCKED</text>
-  <line x1="284" y1="74" x2="412" y2="74" stroke="#0F172A" stroke-width="2.4" stroke-linecap="round"/>
-  <circle cx="412" cy="74" r="5.5" fill="#2563EB"/>
+  <text x="406" y="61" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#2457C5" text-anchor="end">BLOCKED</text>
+  <line x1="284" y1="74" x2="412" y2="74" stroke="#11172F" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="412" cy="74" r="5.5" fill="#2457C5"/>
 
-  <line x1="284" y1="122" x2="412" y2="122" stroke="#0F172A" stroke-width="2.4" stroke-linecap="round"/>
-  <circle cx="412" cy="122" r="5.5" fill="#2563EB"/>
+  <line x1="284" y1="122" x2="412" y2="122" stroke="#11172F" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="412" cy="122" r="5.5" fill="#2457C5"/>
 
-  <line x1="284" y1="170" x2="412" y2="170" stroke="#0F172A" stroke-width="2.4" stroke-linecap="round"/>
-  <circle cx="412" cy="170" r="5.5" fill="#2563EB"/>
+  <line x1="284" y1="170" x2="412" y2="170" stroke="#11172F" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="412" cy="170" r="5.5" fill="#2457C5"/>
 
   <!-- Allowed streams passing through gate to threat & vault cards -->
-  <line x1="284" y1="96" x2="424" y2="96" stroke="#94A3B8" stroke-width="2.2"/>
-  <line x1="440" y1="96" x2="494" y2="96" stroke="#94A3B8" stroke-width="2.2" stroke-dasharray="5 4"/>
-  <polygon points="500,96 492,92 492,100" fill="#64748B"/>
+  <line x1="284" y1="96" x2="424" y2="96" stroke="#45516B" stroke-width="2.2"/>
+  <line x1="440" y1="96" x2="494" y2="96" stroke="#45516B" stroke-width="2.2" stroke-dasharray="5 4"/>
+  <polygon points="500,96 492,92 492,100" fill="#45516B"/>
 
-  <line x1="284" y1="148" x2="424" y2="148" stroke="#94A3B8" stroke-width="2.2"/>
-  <line x1="440" y1="148" x2="494" y2="148" stroke="#94A3B8" stroke-width="2.2" stroke-dasharray="5 4"/>
-  <polygon points="500,148 492,144 492,152" fill="#64748B"/>
+  <line x1="284" y1="148" x2="424" y2="148" stroke="#45516B" stroke-width="2.2"/>
+  <line x1="440" y1="148" x2="494" y2="148" stroke="#45516B" stroke-width="2.2" stroke-dasharray="5 4"/>
+  <polygon points="500,148 492,144 492,152" fill="#45516B"/>
 
   <!-- Right-hand security modules -->
-  <rect x="504" y="62" width="192" height="56" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
-  <text x="518" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">URL Threat Check</text>
-  <text x="518" y="106" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#475569">IDN · Heuristics · ML</text>
+  <rect x="504" y="62" width="192" height="56" rx="8" fill="#FFFFFF" stroke="#DDE4F2" stroke-width="1.3"/>
+  <text x="518" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#11172F">URL Threat Check</text>
+  <text x="518" y="106" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#45516B">IDN · Heuristics · ML</text>
 
-  <rect x="504" y="130" width="192" height="56" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.3"/>
-  <text x="518" y="154" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">Encrypted Vault</text>
-  <text x="518" y="174" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#475569">PBKDF2 · AES-GCM-256</text>
+  <rect x="504" y="130" width="192" height="56" rx="8" fill="#FFFFFF" stroke="#DDE4F2" stroke-width="1.3"/>
+  <text x="518" y="154" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#11172F">Encrypted Vault</text>
+  <text x="518" y="174" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#45516B">PBKDF2 · AES-GCM-256</text>
 </svg>

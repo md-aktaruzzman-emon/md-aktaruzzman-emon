@@ -1,9 +1,6 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/identity/emon-masthead-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/identity/emon-masthead.svg">
-    <img src="assets/identity/emon-masthead.svg" alt="Md. Aktaruzzman Emon — Developer Portfolio header with EmOn monogram, CS undergraduate and open-source builder of privacy-first tools and practical software systems" width="760">
-  </picture>
+  <img src="assets/identity/emon-masthead-dark.svg#gh-dark-mode-only" alt="Md. Aktaruzzman Emon — Developer Portfolio header with EmOn monogram, CS undergraduate and open-source builder of privacy-first tools and practical software systems" width="760">
+  <img src="assets/identity/emon-masthead.svg#gh-light-mode-only" alt="Md. Aktaruzzman Emon — Developer Portfolio header with EmOn monogram, CS undergraduate and open-source builder of privacy-first tools and practical software systems" width="760">
 </p>
 
 <p align="center">
@@ -24,13 +21,8 @@
 ### 1. [AUVYQ](https://github.com/md-aktaruzzman-emon/AUVYQ-ad-blocker-Extension) — Privacy-First Ad Blocker & URL Threat Detector
 
 <p>
-  <a href="https://github.com/md-aktaruzzman-emon/AUVYQ-ad-blocker-Extension">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/projects/auvyq-plate-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/projects/auvyq-plate.svg">
-      <img src="assets/projects/auvyq-plate.svg" alt="AUVYQ diagram showing browser requests hitting a 14,347-rule DNR filter gate, with clean requests checked by IDN and local ML heuristics alongside an AES-GCM encrypted vault" width="760">
-    </picture>
-  </a>
+  <a href="https://github.com/md-aktaruzzman-emon/AUVYQ-ad-blocker-Extension#gh-dark-mode-only"><img src="assets/projects/auvyq-plate-dark.svg#gh-dark-mode-only" alt="AUVYQ diagram showing browser requests hitting a 14,347-rule DNR filter gate, with clean requests checked by IDN and local ML heuristics alongside an AES-GCM encrypted vault" width="760"></a>
+  <a href="https://github.com/md-aktaruzzman-emon/AUVYQ-ad-blocker-Extension#gh-light-mode-only"><img src="assets/projects/auvyq-plate.svg#gh-light-mode-only" alt="AUVYQ diagram showing browser requests hitting a 14,347-rule DNR filter gate, with clean requests checked by IDN and local ML heuristics alongside an AES-GCM encrypted vault" width="760"></a>
 </p>
 
 Chrome Manifest V3 extension that keeps all network filtering, threat scoring, and storage strictly on-device.
@@ -47,13 +39,8 @@ Chrome Manifest V3 extension that keeps all network filtering, threat scoring, a
 ### 2. [Z.ai Chat Exporter](https://github.com/md-aktaruzzman-emon/Z.ai-Chat-Exporter) — Client-Side AI Conversation Archiving
 
 <p>
-  <a href="https://github.com/md-aktaruzzman-emon/Z.ai-Chat-Exporter">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/projects/zai-exporter-plate-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/projects/zai-exporter-plate.svg">
-      <img src="assets/projects/zai-exporter-plate.svg" alt="Z.ai Chat Exporter diagram showing a virtualized chat scroll scraper feeding a client-side MV3 offscreen engine fanning out to PDF, DOCX, Markdown, HTML, JSON, and 4 additional formats" width="760">
-    </picture>
-  </a>
+  <a href="https://github.com/md-aktaruzzman-emon/Z.ai-Chat-Exporter#gh-dark-mode-only"><img src="assets/projects/zai-exporter-plate-dark.svg#gh-dark-mode-only" alt="Z.ai Chat Exporter diagram showing a virtualized chat scroll scraper feeding a client-side MV3 offscreen engine fanning out to PDF, DOCX, Markdown, HTML, JSON, and 4 additional formats" width="760"></a>
+  <a href="https://github.com/md-aktaruzzman-emon/Z.ai-Chat-Exporter#gh-light-mode-only"><img src="assets/projects/zai-exporter-plate.svg#gh-light-mode-only" alt="Z.ai Chat Exporter diagram showing a virtualized chat scroll scraper feeding a client-side MV3 offscreen engine fanning out to PDF, DOCX, Markdown, HTML, JSON, and 4 additional formats" width="760"></a>
 </p>
 
 Chrome Manifest V3 extension that captures long, virtualized-scroll chats and exports documents completely in-browser.
@@ -69,13 +56,8 @@ Chrome Manifest V3 extension that captures long, virtualized-scroll chats and ex
 ### 3. [Scaneliq](https://github.com/md-aktaruzzman-emon/Scaneliq-Doc-Scanner) — Offline-First Android Document Scanner
 
 <p>
-  <a href="https://github.com/md-aktaruzzman-emon/Scaneliq-Doc-Scanner">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/projects/scaneliq-plate-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/projects/scaneliq-plate.svg">
-      <img src="assets/projects/scaneliq-plate.svg" alt="Scaneliq diagram showing a cropped document scan frame with highlighted bilingual OCR band feeding into Kotlin Tesseract Bengali OCR, ML Kit Latin OCR, and SQLite FTS5 indexing" width="760">
-    </picture>
-  </a>
+  <a href="https://github.com/md-aktaruzzman-emon/Scaneliq-Doc-Scanner#gh-dark-mode-only"><img src="assets/projects/scaneliq-plate-dark.svg#gh-dark-mode-only" alt="Scaneliq diagram showing a cropped document scan frame with highlighted bilingual OCR band feeding into Kotlin Tesseract Bengali OCR, ML Kit Latin OCR, and SQLite FTS5 indexing" width="760"></a>
+  <a href="https://github.com/md-aktaruzzman-emon/Scaneliq-Doc-Scanner#gh-light-mode-only"><img src="assets/projects/scaneliq-plate.svg#gh-light-mode-only" alt="Scaneliq diagram showing a cropped document scan frame with highlighted bilingual OCR band feeding into Kotlin Tesseract Bengali OCR, ML Kit Latin OCR, and SQLite FTS5 indexing" width="760"></a>
 </p>
 
 Offline Android document scanner pairing native Bengali OCR and Latin OCR without cloud storage dependencies.
