@@ -1,42 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-labelledby="t d">
-  <title id="t">Z.ai Chat Exporter identity plate</title>
-  <desc id="d">Abstract plate: a conversation thread on the left fanning out through a client-side pipeline into format blocks for PDF, DOCX, Markdown, HTML and JSON.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" width="960" height="240" role="img" aria-labelledby="title desc">
+  <title id="title">Z.ai Chat Exporter architecture diagram (Light Theme)</title>
+  <desc id="desc">Architecture overview of Z.ai Chat Exporter Chrome MV3 extension showing virtualized DOM scraping with table and math preservation, client-side offscreen document rendering, and nine local export formats.</desc>
+  <rect x="1" y="1" width="958" height="238" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="28" y="1" width="64" height="3" rx="1.5" fill="#2563EB"/>
 
-<rect width="800" height="450" fill="#F8FAFC"/>
-<rect width="800" height="450" fill="url(#pl-grid)"/>
-<pattern id="pl-grid" width="25" height="25" patternUnits="userSpaceOnUse">
-  <path d="M 25 0 L 0 0 0 25" fill="none" stroke="#CBD5E1" stroke-opacity="0.5" stroke-width="1.0"/>
-</pattern>
-<rect x="12" y="12" width="776" height="426" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
-<text x="36.0" y="54.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.0" fill="#2563EB" text-anchor="start" letter-spacing="2">CASE 03</text>
-<text x="36.0" y="92.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="30.0" fill="#0B1220" text-anchor="start">Z.ai Chat Exporter</text>
-<text x="36.0" y="116.0" font-family="'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.0" fill="#64748B" text-anchor="start">AI conversation export tool</text>
-<g stroke="#CBD5E1" stroke-width="2" fill="none"><path d="M 2 12 H 12 V 2"/><path d="M 798 12 H 788 V 2"/><path d="M 2 438 H 12 V 448"/><path d="M 798 438 H 788 V 448"/></g>
-<line x1="36" y1="410" x2="764" y2="410" stroke="#CBD5E1" stroke-width="1"/>
-<text x="36.0" y="432.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#64748B" text-anchor="start" letter-spacing="0.5">JAVASCRIPT · CHROME MV3 · CLIENT-SIDE ONLY · 9 FORMATS · PDF / DOCX / MD / HTML / JSON</text>
-<rect x="430" y="110" width="140" height="14" rx="7" fill="#0B1220"/>
-<rect x="430" y="136" width="112" height="14" rx="7" fill="#CBD5E1"/>
-<rect x="430" y="162" width="140" height="14" rx="7" fill="#0B1220"/>
-<rect x="430" y="188" width="96" height="14" rx="7" fill="#CBD5E1"/>
-<rect x="430" y="214" width="132" height="14" rx="7" fill="#0B1220"/>
-<text x="500.0" y="250.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#64748B" text-anchor="middle" letter-spacing="1">CONVERSATION</text>
-<circle cx="580" cy="212" r="10" fill="none" stroke="#2563EB" stroke-width="2.4"/>
-<text x="580.0" y="240.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#2563EB" text-anchor="middle" letter-spacing="1">OFFSCREEN</text>
-<line x1="570" y1="166" x2="568" y2="205" stroke="#CBD5E1" stroke-width="1.6"/>
-<path d="M 588 212 C 610 212 600 100 636 100" stroke="#CBD5E1" stroke-width="1.5" fill="none"/>
-<rect x="640" y="87" width="52" height="26" fill="#DBEAFE" fill-opacity="0.6" stroke="#0B1220" stroke-width="1.4"/>
-<text x="666.0" y="104.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.0" fill="#0B1220" text-anchor="middle" letter-spacing="0.8">PDF</text>
-<path d="M 588 212 C 610 212 670 130 706 130" stroke="#CBD5E1" stroke-width="1.5" fill="none"/>
-<rect x="710" y="117" width="52" height="26" fill="#DBEAFE" fill-opacity="0.6" stroke="#0B1220" stroke-width="1.4"/>
-<text x="736.0" y="134.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.0" fill="#0B1220" text-anchor="middle" letter-spacing="0.8">DOCX</text>
-<path d="M 588 212 C 610 212 620 190 656 190" stroke="#CBD5E1" stroke-width="1.5" fill="none"/>
-<rect x="660" y="177" width="52" height="26" fill="#DBEAFE" fill-opacity="0.6" stroke="#0B1220" stroke-width="1.4"/>
-<text x="686.0" y="194.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.0" fill="#0B1220" text-anchor="middle" letter-spacing="0.8">MD</text>
-<path d="M 588 212 C 610 212 684 240 720 240" stroke="#CBD5E1" stroke-width="1.5" fill="none"/>
-<rect x="724" y="227" width="52" height="26" fill="#DBEAFE" fill-opacity="0.6" stroke="#0B1220" stroke-width="1.4"/>
-<text x="750.0" y="244.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.0" fill="#0B1220" text-anchor="middle" letter-spacing="0.8">HTML</text>
-<path d="M 588 212 C 610 212 628 292 664 292" stroke="#CBD5E1" stroke-width="1.5" fill="none"/>
-<rect x="668" y="279" width="52" height="26" fill="#DBEAFE" fill-opacity="0.6" stroke="#0B1220" stroke-width="1.4"/>
-<text x="694.0" y="296.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.0" fill="#0B1220" text-anchor="middle" letter-spacing="0.8">JSON</text>
-<text x="764.0" y="402.0" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.0" fill="#0B1220" text-anchor="end" letter-spacing="1">9 EXPORT FORMATS — GENERATED IN-BROWSER</text>
+  <!-- Left metadata column -->
+  <text x="28" y="48" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" fill="#2563EB" letter-spacing="1.8">CHROME EXTENSION · MV3</text>
+  <text x="28" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="700" fill="#0F172A">Z.ai Chat Exporter</text>
+  <text x="28" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#475569">In-browser conversation archiving</text>
+  <text x="28" y="133" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#475569">with math &amp; table fidelity</text>
+  <rect x="28" y="160" width="256" height="28" rx="6" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+  <text x="40" y="178" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" fill="#1D4ED8">v2.1.0 · 9 FORMATS · ZERO CLOUD</text>
+  <text x="28" y="212" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#64748B">JAVASCRIPT · PDF-LIB · DOCX · KATEX</text>
+
+  <!-- Vertical divider -->
+  <line x1="316" y1="28" x2="316" y2="212" stroke="#E2E8F0" stroke-width="1.2"/>
+
+  <!-- Pipeline header -->
+  <text x="340" y="42" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#64748B" letter-spacing="1.4">EXPORT PIPELINE</text>
+  <text x="932" y="42" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" fill="#2563EB" text-anchor="end" letter-spacing="1.2">100% IN-BROWSER</text>
+
+  <!-- Stage 1 -->
+  <rect x="340" y="58" width="176" height="128" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="340" y="58" width="176" height="28" rx="8" fill="#EFF6FF"/>
+  <rect x="340" y="78" width="176" height="8" fill="#EFF6FF"/>
+  <text x="354" y="76" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#2563EB">01 · DOM CAPTURE</text>
+  <text x="354" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#0F172A">Thread Extraction</text>
+  <text x="354" y="131" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">Virtualized scroll capture</text>
+  <text x="354" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">Tables &amp; PII redaction</text>
+  <text x="354" y="172" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#64748B">scraper.js · sanitize.js</text>
+
+  <!-- Arrow 1 -->
+  <line x1="521" y1="122" x2="540" y2="122" stroke="#2563EB" stroke-width="1.8"/>
+  <polygon points="545,122 538,118 538,126" fill="#2563EB"/>
+
+  <!-- Stage 2 -->
+  <rect x="548" y="58" width="176" height="128" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="548" y="58" width="176" height="28" rx="8" fill="#EFF6FF"/>
+  <rect x="548" y="78" width="176" height="8" fill="#EFF6FF"/>
+  <text x="562" y="76" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#2563EB">02 · RENDER ENGINE</text>
+  <text x="562" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#0F172A">Offscreen Builder</text>
+  <text x="562" y="131" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">Vector &amp; raster PDFs</text>
+  <text x="562" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">DOCX + KaTeX equations</text>
+  <text x="562" y="172" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#64748B">offscreen.js · katex</text>
+
+  <!-- Arrow 2 -->
+  <line x1="729" y1="122" x2="748" y2="122" stroke="#2563EB" stroke-width="1.8"/>
+  <polygon points="753,122 746,118 746,126" fill="#2563EB"/>
+
+  <!-- Stage 3 -->
+  <rect x="756" y="58" width="176" height="128" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+  <rect x="756" y="58" width="176" height="28" rx="8" fill="#EFF6FF"/>
+  <rect x="756" y="78" width="176" height="8" fill="#EFF6FF"/>
+  <text x="770" y="76" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" fill="#2563EB">03 · LOCAL OUTPUT</text>
+  <text x="770" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#0F172A">9 Export Formats</text>
+  <text x="770" y="131" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">PDF (×2) · DOCX · MD</text>
+  <text x="770" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">HTML · JSON · PNG · CSV</text>
+  <text x="770" y="172" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#64748B">+ TXT · local download</text>
+
+  <!-- Pipeline footer -->
+  <text x="340" y="212" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#64748B">NO EXTERNAL SERVERS · 12 TEST FILES · PAUSED AT RELEASE v2.1.0</text>
 </svg>
