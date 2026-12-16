@@ -1,6 +1,9 @@
 <p align="center">
-  <img src="assets/identity/emon-masthead.svg#gh-light-mode-only" alt="Md. Aktaruzzman Emon — Software Engineering Portfolio header with EmOn monogram, B.Sc. in CSE at University of Asia Pacific (Class of 2029), and focus areas" width="860">
-  <img src="assets/identity/emon-masthead-dark.svg#gh-dark-mode-only" alt="Md. Aktaruzzman Emon — Software Engineering Portfolio header (dark theme) with EmOn monogram, B.Sc. in CSE at University of Asia Pacific (Class of 2029), and focus areas" width="860">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/identity/emon-masthead-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/identity/emon-masthead.svg">
+    <img src="assets/identity/emon-masthead.svg" alt="Md. Aktaruzzman Emon — Software Engineering Portfolio header with EmOn monogram, B.Sc. in CSE at University of Asia Pacific (Class of 2029), and focus areas" width="860">
+  </picture>
 </p>
 
 <p align="center">
@@ -22,8 +25,11 @@
 
 <p>
   <a href="https://github.com/md-aktaruzzman-emon/AUVYQ-ad-blocker-Extension">
-    <img src="assets/projects/auvyq-plate.svg#gh-light-mode-only" alt="AUVYQ architecture diagram showing three on-device stages: DNR and cosmetic gate (14,347 rules), two-tier URL threat detector with IDN checks and local ML, and PBKDF2/AES-GCM encrypted vault" width="840">
-    <img src="assets/projects/auvyq-plate-dark.svg#gh-dark-mode-only" alt="AUVYQ architecture diagram (dark theme) showing three on-device stages: DNR and cosmetic gate (14,347 rules), two-tier URL threat detector with IDN checks and local ML, and PBKDF2/AES-GCM encrypted vault" width="840">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/projects/auvyq-plate-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/projects/auvyq-plate.svg">
+      <img src="assets/projects/auvyq-plate.svg" alt="AUVYQ architecture diagram showing three on-device stages: DNR and cosmetic gate (14,347 rules), two-tier URL threat detector with IDN checks and local ML, and PBKDF2/AES-GCM encrypted vault" width="840">
+    </picture>
   </a>
 </p>
 
@@ -38,8 +44,11 @@ Chrome Manifest V3 extension that keeps all network filtering and threat scoring
 
 <p>
   <a href="https://github.com/md-aktaruzzman-emon/Z.ai-Chat-Exporter">
-    <img src="assets/projects/zai-exporter-plate.svg#gh-light-mode-only" alt="Z.ai Chat Exporter architecture diagram showing virtualized DOM scraping, offscreen pdf-lib/docx/KaTeX rendering, and 9 local export formats" width="840">
-    <img src="assets/projects/zai-exporter-plate-dark.svg#gh-dark-mode-only" alt="Z.ai Chat Exporter architecture diagram (dark theme) showing virtualized DOM scraping, offscreen pdf-lib/docx/KaTeX rendering, and 9 local export formats" width="840">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/projects/zai-exporter-plate-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/projects/zai-exporter-plate.svg">
+      <img src="assets/projects/zai-exporter-plate.svg" alt="Z.ai Chat Exporter architecture diagram showing virtualized DOM scraping, offscreen pdf-lib/docx/KaTeX rendering, and 9 local export formats" width="840">
+    </picture>
   </a>
 </p>
 
@@ -54,8 +63,11 @@ Chrome Manifest V3 extension that captures long, virtualized-scroll AI conversat
 
 <p>
   <a href="https://github.com/md-aktaruzzman-emon/Scaneliq-Doc-Scanner">
-    <img src="assets/projects/scaneliq-plate.svg#gh-light-mode-only" alt="Scaneliq architecture diagram showing local document capture, dual Bengali Tesseract Kotlin bridge and ML Kit Latin OCR, and SQLite FTS5 indexing under reliability hardening" width="840">
-    <img src="assets/projects/scaneliq-plate-dark.svg#gh-dark-mode-only" alt="Scaneliq architecture diagram (dark theme) showing local document capture, dual Bengali Tesseract Kotlin bridge and ML Kit Latin OCR, and SQLite FTS5 indexing under reliability hardening" width="840">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/projects/scaneliq-plate-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/projects/scaneliq-plate.svg">
+      <img src="assets/projects/scaneliq-plate.svg" alt="Scaneliq architecture diagram showing local document capture, dual Bengali Tesseract Kotlin bridge and ML Kit Latin OCR, and SQLite FTS5 indexing under reliability hardening" width="840">
+    </picture>
   </a>
 </p>
 
